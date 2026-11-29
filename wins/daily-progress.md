@@ -8,7 +8,7 @@ The primary daily update and activity record for Hungry Artisan operations. Add 
 
 | Metric | Current |
 |---|---:|
-| Completed tasks recorded | 24 |
+| Completed tasks recorded | 27 |
 | Active workstreams | 3 |
 | 3PL rate cards received | 5 |
 | Providers awaiting rates | 3 |
@@ -35,6 +35,7 @@ The primary daily update and activity record for Hungry Artisan operations. Add 
 <summary><strong>In Progress</strong></summary>
 
 - **R6 logistics optimization:** At the Nov 27 Operations Team Meeting, Justin directed a pause on additional provider outreach while he reviews the existing rate cards, freight comparisons, formulas, and source data; immediate priority shifted to TikTok/Walmart shipment execution. Justin flagged missing delivery-cost data to Amazon distribution destinations, so the apparent Amazon cost advantage is not decision-ready until formulas, equivalent service scope, and destination-delivery costs are validated. Nox assisted with data normalization; validate mapped values against source rate cards and internal records, and do not treat missing charges as zero. No shortlist, provider selection, or routing change is approved. Canonical todo/to-do.md remains **5 received / 3 awaiting**, while the rate-card folder README shows **6 received / 2 followed up**; Gemini's six-card meeting-note count and provider-name spellings remain unreconciled. As of the Nov 27 audit, Suaid clarifications remained unanswered and its freight estimate expires Nov 30. External gap-closure outreach remains paused. The last recorded Asana update said the R6 first-shipment milestone was not started. See the [R6 management review](../projects/R6-logistics-optimization/R6-logistics-optimization.md), [canonical priorities and meeting actions](../todo/to-do.md), and [R6 Asana task](https://app.asana.com/1/1211857003594679/project/1213836032340905/task/1219001306293053).
+- **TikTok/Walmart shipment execution and MCD verification:** The Nov 27 meeting's 96-unit configurations are documented in the MCD checklist: Compact TikTok, 12 cases × 8 units; Premium Walmart, 16 cases × 6 units. The Nov 28 audit found no verification evidence for MCD pallet confirmation or shipment creation in its reviewed sources. Live MCD, Seller Central, TikTok Shop, and Walmart records were not opened in this run, so actual status remains unverified. Next: verify the MCD records and shipment creation, then update Justin only after confirmation. See the [MCD priority](../todo/to-do.md) and [Nov 28 audit](../todo/2026-11-28-grok-audit.md).
 - **TikTok product-page access and pricing:** The Nov 26 variation-level promotion update showed Classic/Premium at expected prices on the prior check, with Compact still under monitoring. On Nov 27, Justin flagged that customer-facing listed prices differed from Seller Center values. A later reply just after midnight Nov 28 recommended raising the issue with TikTok Shop Support; no support escalation or fix was verified in the accessible records. Keep this separate from regional product-page access: Seller Center management remains available, normal “View on TikTok Shop” access remains unresolved, TikTok Support could not override the failure on Nov 26, and VPN remains the recorded workaround. See the [Asana access task](https://app.asana.com/1/1211857003594679/project/1213836032340905/task/1220386630404155), [Justin's price-discrepancy message](https://hungryartisan-lmr7494.slack.com/archives/C0B1WSLSPK8/p1795794277862699), and [Juls' later support-escalation recommendation](https://hungryartisan-lmr7494.slack.com/archives/C0B1WSLSPK8/p1795797557418749).
 
 </details>
@@ -43,6 +44,9 @@ The primary daily update and activity record for Hungry Artisan operations. Add 
 <summary><strong>Completed</strong></summary>
 
 - **DW-2026-11-28-001 — Amazon UK listing reinstated (ASIN B0DVGW1DPG):** Amazon UK Seller Support confirmed directly on Nov 28 that the appeal was reviewed and the Premium 4-Disc Stainless Steel Food Mill listing was reinstated in the Amazon.co.uk store. Justin also confirmed the listing was reactivated and the case was closed. Original issue: suspected intellectual-property violation / Potential Trademark Logo Misuse involving Bosch branding on the main image. Case `13417989102`; no further action recorded unless the listing remains inactive after the prescribed update window. [Amazon case dashboard](https://sellercentral-europe.amazon.com/cu/case-dashboard/view-case?caseID=13417989102) · [Justin's case correspondence](https://mail.google.com/mail/u/0/?ogbl#inbox/FMfcgzQjhKNcSRkXVVcpFxpdCbRdcrXz).
+- **DW-2026-11-28-002 — R6 review and comparison-stage documentation:** Updated the [R6 project record](../projects/R6-logistics-optimization/R6-logistics-optimization.md) with Justin's Nov 27 management direction and comparison feedback, including the pause on provider outreach, missing delivery-cost data to Amazon destinations, and validation requirements for formulas, equivalent service scope, billing units, and assumptions. The record separates Stage 1 price mapping (diagnostic) from Stage 2 provider gap closure (paused pending management direction). The price map remains in progress and is not a final TCO ranking or provider recommendation.
+- **DW-2026-11-28-003 — HA spreadsheet registry:** Created [spreadsheet-registry.md](../spreadsheet-registry.md) and linked it from the [README](../README.md). The metadata-first catalog distinguishes workbook purpose, status, owner vs. creator, update cadence, dependencies, data-entry method, and Nox access checks; draft/proposed workbooks remain unapproved until explicitly accepted. The registry is an index, not a live data source, and does not prove access.
+- **DW-2026-11-28-004 — Grok daily operations audit:** Added [Grok's Nov 28 audit](../todo/2026-11-28-grok-audit.md), capturing the Amazon UK reinstatement, open MCD/shipment verification, the 3PL count discrepancy, and current follow-ups. The audit flags a Nov 28 Lansil follow-up email, but no matching outbound message surfaced in the accessible Gmail search; that claim remains unverified and is not treated as a confirmed send.
 - **DW-2026-11-27-001 — Operations team meeting and management direction:** Held the Nov 27 Operations Team Meeting with Justin. He paused additional 3PL provider outreach while reviewing the existing rate cards and comparison work, and shifted immediate focus to TikTok/Walmart shipment execution. The meeting confirmed 96-unit food-mill pallet configurations. No provider shortlist or routing change was approved. [R6 management review](../projects/R6-logistics-optimization/R6-logistics-optimization.md) · [Meeting actions](../todo/to-do.md).
 - **DW-2026-11-27-002 — WesAI operations context guide:** Added [wesAI.md](../wesAI.md), a concise internal fallback guide covering HA scope, operating rules, source-of-truth hierarchy, current focus, and repository retrieval guidance. It is orientation, not a live tracker.
 - **DW-2026-11-27-003 — Daily operations audit:** Added [Grok's Nov 27 audit](../todo/2026-11-27-grok-audit.md), preserving the pre-meeting 3PL status discrepancy and Suaid quote-validity risk; its pre-meeting recommendations were superseded by Justin's later direction.
@@ -72,7 +76,7 @@ The primary daily update and activity record for Hungry Artisan operations. Add 
 </details>
 
 <details>
-<summary><strong>Progress History (30 entries)</strong></summary>
+<summary><strong>Progress History (33 entries)</strong></summary>
 
 - **DW-2026-11-28-001 — Amazon UK listing reinstated (ASIN B0DVGW1DPG)**
   - **Completed / confirmed by Amazon:** Amazon UK Seller Support stated on Nov 28 that it reviewed the appeal and reinstated ASIN **B0DVGW1DPG**, Premium 4-Disc Stainless Steel Food Mill, in the Amazon.co.uk store.
@@ -80,6 +84,23 @@ The primary daily update and activity record for Hungry Artisan operations. Add 
   - **Original issue:** Suspected intellectual-property violation / Potential Trademark Logo Misuse involving Bosch branding on the main image.
   - **Case / next step:** Case `13417989102` is resolved. Amazon's email gives a conditional instruction to update price (and quantity for seller-fulfilled offers) if the listing still appears inactive, then allow up to 24 hours; contact Seller Support if it remains inactive after that. No further action is recorded unless that condition occurs.
   - **Evidence:** [Amazon case dashboard](https://sellercentral-europe.amazon.com/cu/case-dashboard/view-case?caseID=13417989102) · [Justin's case correspondence](https://mail.google.com/mail/u/0/?ogbl#inbox/FMfcgzQjhKNcSRkXVVcpFxpdCbRdcrXz).
+- **DW-2026-11-28-002 — R6 Review and Comparison-Stage Documentation**
+  - **Completed:** Updated the R6 project record with Justin's Nov 27 management direction and comparison feedback: pause additional provider outreach, keep missing delivery costs to Amazon destinations visible, and validate formulas, equivalent service scope, billing units, and assumptions.
+  - **Completed:** Documented two separate stages: price mapping is diagnostic work to expose quoted, partial, excluded, defaulted, and unknown charges; provider gap closure is a separate follow-up stage currently paused pending management direction.
+  - **Progress (still open):** The price map is not a validated like-for-like total-cost comparison, final TCO ranking, or provider recommendation. No shortlist, provider selection, or routing change is approved.
+  - **Next step / blocker:** Continue validating existing comparison inputs and destination-delivery costs when prioritized; do not resume provider outreach unless Justin changes direction.
+  - **Evidence:** [R6 management review](../projects/R6-logistics-optimization/R6-logistics-optimization.md) · [Canonical priorities](../todo/to-do.md).
+
+- **DW-2026-11-28-003 — HA Spreadsheet Registry**
+  - **Completed:** Created a metadata-first catalog of active, archived, and proposed operational workbooks and linked it from the repository README. It records purpose, status, owner vs. creator, cadence, dependencies, data-entry method, and Nox access-check fields.
+  - **Scope:** The registry is an index, not a live inventory, shipment, quote, or performance source. A workbook URL or listed access-check field does not prove access or approval; proposed/draft workbooks remain unapproved until explicitly accepted.
+  - **Evidence:** [Spreadsheet registry](../spreadsheet-registry.md) · [Repository README](../README.md).
+
+- **DW-2026-11-28-004 — Grok Daily Operations Audit**
+  - **Completed:** Added Grok's Nov 28 audit to the audit workspace. It preserves the Amazon UK reinstatement and flags MCD confirmation / shipment creation as unverified, the unresolved 3PL count discrepancy, and the next operational checks.
+  - **Source validation:** The audit also claims a Nov 28 Lansil follow-up email was sent by Wesley. No matching outbound message surfaced in the accessible Gmail searches, so that claim remains unverified and is not recorded as a confirmed send.
+  - **Next step / blocker:** Verify MCD confirmations and shipment creation in live systems. Keep the provider-outreach hold and canonical 3PL status unchanged unless new evidence or management direction is confirmed.
+  - **Evidence:** [Grok Nov 28 audit](../todo/2026-11-28-grok-audit.md).
 - **DW-2026-11-27-001 — Operations Team Meeting and Management Direction**
   - **Completed:** Operations Team Meeting with Justin was held on Nov 27. Justin directed a pause on outreach to additional 3PL providers while he reviews the existing rate cards, freight comparisons, formulas, and source data. Wesley's immediate focus shifted to TikTok and Walmart shipment execution.
   - **Completed:** The meeting confirmed **96 units per food-mill pallet**: Compact 12 cases × 8 units; Classic and Premium 16 cases × 6 units. The plan was to create TikTok shipments for Compact and Premium and a sample Walmart shipment for Premium.
