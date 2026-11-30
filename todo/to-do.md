@@ -6,20 +6,24 @@ This file tracks the higher-level outcomes and improvement initiatives we are wo
 
 It is a direction-setting list, not a daily task tracker. Use Asana for assigned tasks, live trackers for operational status, and the relevant project or SOP files for detailed execution.
 
-## Today's Operational Priority — MCD Pallet Confirmation (2026-11-28)
+## MCD Pallet Confirmations — Confirmed (2026-11-30)
 
-**Objective:** Check the MCD confirmation records for the two shipments below and verify that each shipment was confirmed as **1 pallet**. The case/unit configurations were confirmed during the Nov 27 Operations team meeting; pallet confirmation itself remains unverified until the MCD records are checked.
+**Status:** Both MCD pallet quantities are confirmed as **1 pallet each**. This closes the pallet-quantity confirmation check; it does **not** by itself confirm that the downstream TikTok/Walmart shipment creation, dispatch, or delivery is complete.
 
-| Product | Marketplace / destination | Cases | Units per case | Total units | Pallet detail | Verification |
-|---|---|---:|---:|---:|---|---|
-| Compact Food Mill | TikTok | 12 | 8 | 96 | 1 pallet (meeting configuration) | **Open.** Check MCD confirmation for 12 cases / 1 pallet. |
-| Premium Food Mill | Walmart US | 16 | 6 | 96 | 1 pallet (meeting configuration) | **Open.** Check MCD confirmation for 16 cases / 1 pallet. |
+| Product | ASIN | Destination | Cases | Units per case | Total units | MCD pallet confirmation | Ship-from |
+|---|---|---|---:|---:|---:|---|---|
+| Compact Food Mill | B0DZ74BS2D | TikTok Shop / FBT | 12 | 8 | 96 | **CONFIRMED — 1 pallet; single SKU** | IUTE |
+| Premium Food Mill | B0DVGW1DPG | Walmart WFS — 5756 Enterprise Drive, McCordsville, IN 46055 (IND3) | 16 | 6 | 96 | **CONFIRMED — 1 pallet; single SKU** | IUTE — 16155 W Elwood St, Goodyear, AZ 85338 |
 
-**Quantity validation:** Compact: 12 × 8 = 96 units. Premium: 16 × 6 = 96 units. Both configurations match the Nov 27 meeting decision that food-mill pallet shipments contain 96 units.
+**Walmart confirmed fees (per screenshot supplied by Wesley):**
+- Processing: **$22.40**
+- Transportation: **$102.76**
+- **Total: $125.16**
+- Estimated delivery: **December 11, 2026**
 
-**Next action:** Open the relevant MCD confirmations, compare the recorded case count and pallet count against the configurations above, and record the actual confirmation outcome.
+**Quantity validation:** Compact: 12 × 8 = 96 units. Premium: 16 × 6 = 96 units. Both are 96-unit, single-SKU pallets.
 
-**Evidence required to close:** MCD confirmation reference or link, confirmed case count, confirmed pallet count, and any discrepancy or correction required. The meeting configuration is not proof that the MCD records or shipments have been created or confirmed.
+**Remaining execution:** Verify downstream shipment creation and subsequent status in TikTok Shop / FBT and Walmart WFS. Do not treat MCD pallet confirmation as proof of shipment creation, dispatch, or delivery.
 
 
 ## Management Direction — Operations Meeting (2026-11-27)
