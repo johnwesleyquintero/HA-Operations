@@ -53,6 +53,7 @@ Use this section as the fast-access index. Links are grouped by **operational fu
 |---|---|
 | HA Listing Change Calendar | [Open Calendar](https://docs.google.com/spreadsheets/d/1L5jMrKAYBrO1Q6lrg1fdAKKjkiDS3jgxw6F9STgmD7g/edit?gid=101#gid=101) — Listing changes, experiments, and seasonal updates. |
 | HA Promo & Pricing Tracker | [Open Tracker](https://docs.google.com/spreadsheets/d/15lhLdBn4BsS2gDUMA-phiwnq_SxsQZ5tcqHDdI1wPlc/edit?gid=1677883015#gid=1677883015) — Promotions and pricing review. |
+| TikTok Shop Retail Pricing & Promotion Playbook | [Open Playbook](knowledge-based/reference/tiktok-shop-retail-pricing-promotion-playbook.md) — Variation-level retail/promotion setup, List Price controls, PDP observations, and verification log. |
 | HA Title Proposal — A/B Test Planning | [Open Spreadsheet](https://docs.google.com/spreadsheets/d/1qU2f08uGHH8-rvI0RvUxfyDwqH3slvxkv8tQl9V83wQ/edit?gid=337506462#gid=337506462) — Proposed title tests and planning. |
 | HA Creative & Brand Assets | [Open Folder](https://drive.google.com/drive/folders/1cuNij3bOBUQ1-3rsA_3Z6zwgFA2TZTOu) — Shared creative and brand materials. |
 | Amazon US Listing Assets — Main & Secondary Images | [Open Folder](https://drive.google.com/drive/u/0/folders/1hkTlivXsMzQ-Qe--adA9g37inYBPXYlv) — Product media for listing reviews and A/B test preparation. |
