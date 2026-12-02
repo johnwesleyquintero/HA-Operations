@@ -2,17 +2,17 @@
 
 **Owner:** Wesley Quintero  
 **Last updated:** 2026-12-03  
-**Status:** Active monitoring — next PDP check scheduled for 2026-12-04
+**Status:** Retail prices aligned to the promotion campaign sheet; fresh PDP verification pending
 
 ## Purpose
 
-Document the December 3, 2026 TikTok Shop US pricing update, the Seller Center values entered, the customer-facing PDP results observed, and the follow-up verification plan.
+Document the December 3, 2026 TikTok Shop US pricing update, including the subsequent adjustment of all four Retail Prices to match the promotion campaign sheet, the Seller Center values, prior PDP observations, and the next verification step.
 
 **Operating principle:** Record evidence, distinguish seller-controlled settings from TikTok-controlled display behavior, and change only the fields within our control.
 
 ## 1. Pricing fields used
 
-For this update, only **Retail Price** and **Promotion Price** were changed. **List Price was left blank / untouched.**
+For the campaign setup, only **Retail Price** and **Promotion Price** were used. **List Price was left blank / untouched.** All four Retail Prices were subsequently adjusted to match the promotion campaign sheet; Promotion Prices remain aligned with the same sheet.
 
 | Field | Meaning in this workflow | Control | December 3 handling |
 |---|---|---|---|
@@ -27,14 +27,16 @@ Do not enter an invented MSRP or reference price to create a strikethrough. Use 
 
 ### Seller Center values
 
-| Product | Retail Price | Promotion Price | Sales shown in Seller Center |
-|---|---:|---:|---:|
-| 4-Disc | $64.99 | $52.99 | 41 |
-| Compact | $75.39 | $39.99 | 41 |
-| Canning Kit | $32.49 | $24.00 | 87 |
-| ErgoHandle | $59.99 | $47.99 | 13 |
+| Campaign sheet product | Seller Center listing | Retail Price (aligned) | Promotion Price | Sales shown in Seller Center |
+|---|---|---:|---:|---:|
+| Classic FM | ErgoHandle | $59.99 | $47.99 | 13 |
+| Compact FM | Compact | $57.99 | $39.99 | 41 |
+| Canning Kit | Canning Kit | $32.49 | $24.00 | 87 |
+| Premium FM | 4-Disc | $64.99 | $52.99 | 41 |
 
-### Customer-facing PDP observations
+The latest screenshot shows the Seller Center Retail Prices matching the campaign sheet for all four products. The Compact Retail Price is now **$57.99** (previously recorded as $75.39 before the adjustment). The promotion prices are unchanged.
+
+### Customer-facing PDP observations — earlier check
 
 | Product | PDP result on December 3 | Observation |
 |---|---|---|
@@ -43,13 +45,13 @@ Do not enter an invented MSRP or reference price to create a strikethrough. Use 
 | Canning Kit | $32.49; no strikethrough observed | Promotion had just been updated; recheck |
 | ErgoHandle | $47.99 with $59.99 struck through; -20% displayed | Strikethrough was visible |
 
-**Interpretation:** Seller Center records the prices configured by the seller. The PDP is the customer-facing presentation. The December 3 check showed that the ErgoHandle comparison display was visible, while the other three products did not yet show a strikethrough. The difference is an observed platform-display outcome; the precise eligibility and verification logic should not be presented as confirmed unless TikTok documents it.
+**Interpretation:** Seller Center records the prices configured by the seller. The PDP is the customer-facing presentation. The earlier December 3 check showed that the ErgoHandle comparison display was visible, while the other three products did not show a strikethrough. These PDP observations predate the latest Retail Price alignment and should not be treated as the current PDP result. A fresh customer-facing check is required. The difference is an observed platform-display outcome; the precise eligibility and verification logic should not be presented as confirmed unless TikTok documents it.
 
 The ErgoHandle result is consistent with the possibility that prior promotion/pricing history affects the display. That explanation remains an interpretation of the observed result, not a confirmed statement from TikTok.
 
 ## 3. Operating procedure
 
-1. Set Retail Price to the genuine regular selling price.
+1. Set Retail Price to the genuine regular selling price recorded in the approved promotion campaign sheet.
 2. Set Promotion Price to the intended promotional price at the **variation level**, matching the approved pricing sheet.
 3. Leave List Price blank unless a genuine, supportable manufacturer/supplier reference price exists and its use is policy-compliant.
 4. Do not manipulate Retail Price or List Price to manufacture a larger discount or force a strikethrough.
@@ -88,10 +90,12 @@ If asked whether we can force the strikethrough:
 
 ## 6. Follow-up — December 4, 2026
 
-- [ ] Compact: Check whether $75.39 / $39.99 displays a strikethrough.
-- [ ] 4-Disc: Check whether $64.99 / $52.99 displays a strikethrough.
-- [ ] Canning Kit: Check whether $32.49 / $24.00 displays a strikethrough.
-- [ ] ErgoHandle: Confirm whether $47.99 / $59.99 (-20%) remains displayed.
+Recheck the customer-facing PDP after the Retail Price alignment. The earlier December 3 PDP observations are historical and need to be refreshed.
+
+- [ ] Compact: Check the PDP after setting Retail $57.99 / Promo $39.99.
+- [ ] 4-Disc: Check the PDP after confirming Retail $64.99 / Promo $52.99.
+- [ ] Canning Kit: Check the PDP after confirming Retail $32.49 / Promo $24.00.
+- [ ] ErgoHandle: Check the PDP after confirming Retail $59.99 / Promo $47.99.
 - [ ] Capture Seller Center and PDP screenshots for all four products.
 - [ ] Add the dated results below without deleting the December 3 baseline.
 
@@ -99,10 +103,11 @@ If asked whether we can force the strikethrough:
 
 | Check date | Product | Seller Center values | PDP result | Evidence / notes |
 |---|---|---|---|---|
-| 2026-12-03 | Compact | Retail $75.39 / Promo $39.99 | $75.39; no strikethrough observed | Baseline observation; screenshots to be retained with task evidence |
-| 2026-12-03 | 4-Disc | Retail $64.99 / Promo $52.99 | $64.99; no strikethrough observed | Baseline observation; screenshots to be retained with task evidence |
-| 2026-12-03 | Canning Kit | Retail $32.49 / Promo $24.00 | $32.49; no strikethrough observed | Baseline observation; screenshots to be retained with task evidence |
-| 2026-12-03 | ErgoHandle | Retail $59.99 / Promo $47.99 | $47.99; $59.99 struck through; -20% | Baseline observation; screenshots to be retained with task evidence |
+| 2026-12-03 — earlier check | Compact | Retail $75.39 / Promo $39.99 | $75.39; no strikethrough observed | Historical PDP observation before Retail Price alignment |
+| 2026-12-03 — updated values | Compact FM | Retail $57.99 / Promo $39.99 | Not yet rechecked | Seller Center values match campaign sheet in supplied screenshot |
+| 2026-12-03 — updated values | Premium FM / 4-Disc | Retail $64.99 / Promo $52.99 | Not yet rechecked | Seller Center values match campaign sheet in supplied screenshot |
+| 2026-12-03 — updated values | Canning Kit | Retail $32.49 / Promo $24.00 | Not yet rechecked | Seller Center values match campaign sheet in supplied screenshot |
+| 2026-12-03 — updated values | Classic FM / ErgoHandle | Retail $59.99 / Promo $47.99 | Not yet rechecked after alignment | Earlier check showed $47.99 with $59.99 struck through (-20%) |
 
 ## Related records
 
@@ -110,4 +115,4 @@ If asked whether we can force the strikethrough:
 - [HA Promo & Pricing Tracker](https://docs.google.com/spreadsheets/d/15lhLdBn4BsS2gDUMA-phiwnq_SxsQZ5tcqHDdI1wPlc/edit?gid=1677883015#gid=1677883015) — pricing and promotion reference.
 - [TikTok Shop Seller Center](https://seller-us.tiktok.com/homepage?shop_region=US) — seller-side configuration.
 
-**Recordkeeping note:** This playbook records the December 3 configuration and observed PDP results supplied for this update. Retain source screenshots and verify current TikTok policy before making future pricing changes.
+**Recordkeeping note:** The supplied December 3 screenshot confirms that Seller Center Retail Prices and Promotion Prices match the campaign sheet for all four products. It does not show the customer-facing PDP after the latest adjustment. Keep earlier PDP observations as historical evidence and record fresh results after verification. Retain source screenshots and verify current TikTok policy before making future pricing changes.
