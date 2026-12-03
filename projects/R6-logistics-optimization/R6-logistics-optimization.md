@@ -15,6 +15,32 @@ The face-value savings from alternative forwarders may be partially offset by Am
 - Full logistics strategy and Step 1 data requirements documented in the 2027 Logistics Strategy: *Hungry Artisan — 2027 Logistics Strategy*
 
 
+## Management Conclusion — Operations Team Meeting (2026-12-04)
+
+**Status:** Direction updated; no new forwarder or route selected.
+
+### AWD decision
+- Retain AWD. Justin's current direction is that AWD auto-fulfills inventory into FBA, avoids the manual workflow associated with a 3PL / Flexport path, and is competitively priced enough that no wholesale AWD change is needed.
+- Manual Amazon US shipments are not needed for the current operating plan. This supersedes the earlier scenario framing that treated AWD elimination or bypass as the primary decision to pursue.
+- Keep the AWD workflow as the operating baseline. Do not interpret this as proof that every AWD/AGL shipment is always lowest-cost.
+
+### Freight comparison focus
+- Do not default blindly to AGL. Benchmark AGL against DDP offers from **Rivera, Tactical, Leopard, and NTMK** (provider names supplied from Maria's identification).
+- Evaluate DDP on actual quoted scope, including whether duties/tariffs are paid directly, destination delivery, accessorials, exclusions, quote validity, and shipment assumptions.
+- Maintain a reusable shortlist / comparison system for future logistics needs. The comparison is a reference capability, not approval to reroute an active shipment or select a provider.
+- No provider selection, DDP booking, or change to AWD is recorded by this direction.
+
+### Related operational scope changes
+- Walmart Premium Food Mill replenishment is stopped; current stock is to sell through, after which the Walmart offer is to be discontinued. Wesley's Walmart scope is Canning Kit, Compact FM, and Classic FM.
+- TikTok replenishment is stopped and the channel is planned for discontinuation in 2027. This is recorded in the [Dec 3–4 meeting and reconciliation record](../../reports/2026-12-03-operations-meeting-and-november-actuals-reconciliation.md); it is not a completed channel closure.
+
+### Project status and source boundary
+The R6 objective is now to preserve a practical, reusable freight comparison and benchmark DDP against AGL while retaining AWD. The older milestones and scenario analysis below are historical project framing and should not be read as current authorization to implement direct-to-FBA, 3PL distribution, or AWD elimination.
+
+**Source:** December 4, 2026 management direction supplied by Wesley from the Operations Team Meeting and Company Directives register. Provider names and decision wording have not been independently confirmed against provider quotes in this repository update.
+
+---
+
 ## Management Review — Operations Team Meeting (2026-11-27)
 
 **Direction from Justin**
