@@ -199,3 +199,49 @@ This record consolidates supplied Gemini meeting notes, directive excerpts, case
 - November actuals are corrections to apply and verify in the workbook; no live sheet write is claimed here.
 - Where a report is unavailable (Amazon UK) or not supplied (Shopify), leave the corresponding actual blank.
 - Preserve prior records. Update this file with dated addenda rather than deleting the December 3–4 baseline.
+
+
+## Addendum — November 2026 Actuals: Reporting Window, Source Reports, and Staging Summary (2026-12-04)
+
+This addendum records the subsequently supplied marketplace methodology and staging summary. It does not erase the earlier product-level net-unit reconciliation in Section 3.
+
+### Reporting window
+
+**November 1–30, 2026**, the full closed calendar month, with the reports pulled three days after December 1 in accordance with DIR-004.
+
+### Marketplace sources and reported metrics
+
+| Marketplace | Source report / location | Metric specified | Reported November total |
+|---|---|---|---:|
+| Amazon US | Seller Central US → Business Reports → Detail Page Sales and Traffic by Parent ASIN | Units Ordered plus Units Ordered – B2B, mapped by Parent ASIN (metric wording as supplied; confirm exact field arithmetic in the source export) | 6,163 |
+| Amazon CA | Seller Central CA → Business Reports → Detail Page Sales and Traffic by Parent ASIN | Units ordered plus Units ordered – B2B, mapped by Parent ASIN (metric wording as supplied; confirm exact field arithmetic in the source export) | 292 |
+| Walmart US | Walmart Seller Center → Item Performance / Sales Report | Units Sold, mapped by Item ID; not Orders. Described in the supplied methodology as net of cancellations and refunds. | 405 |
+| TikTok Shop | Seller Center → Data Compass / Product & SKU Sales Export | Items sold, mapped by SKU ID; not SKU orders. | 206 |
+| Shopify | Shopify Admin → Analytics / Sales by Product Report | Net items sold, net of discounts and returns/reversals; excludes $0 Gross sales items such as free recipe books. | 207 |
+| Amazon UK | Amazon UK Business Reports | Not available to the report owner at the time of staging; skipped pending access. | — |
+
+**Reported staged total:** 7,273 units across Amazon US, Amazon CA, Walmart US, TikTok Shop, and Shopify (6,163 + 292 + 405 + 206 + 207). Amazon UK is excluded.
+
+### Staging and mapping location
+
+The supplied workflow states that raw marketplace reports are pasted into the **Data Sources** section of **Monthly Sales Report Staging** in the HA Case Tracker. `Product_Master_Key` maps source SKUs / ASINs to the product master. The Marketplace Reconciliation Summary is reported to show **0 variance**, and the staging output is reported as **7,273 units** for the **HA Inventory Plan → Actuals** tab.
+
+This describes the supplied workbook workflow and reported result. It is not an independent inspection of the live workbook in this repository update.
+
+### Reconciliation conflict — retain both records pending source-level validation
+
+The 7,273-unit staging summary above conflicts with the earlier product-level net-unit corrections recorded in Section 3:
+
+- The earlier correction calculated Amazon US at 6,118 net units (rather than the 6,163 order-sales staging total).
+- The earlier correction calculated Amazon CA at 290 net units (rather than 292 staged).
+- The earlier correction calculated Walmart US at 381 net units (rather than 405 staged).
+- The earlier record left Shopify blank because no source data had been pasted at that time; this addendum now records a supplied Shopify report total of 207 net items.
+- TikTok remains 206 in both records.
+- Amazon UK remains excluded pending access.
+
+The earlier product-level correction set totals **6,995** across the four then-verified marketplaces. The newly supplied aggregate staging total is **7,273**, a difference of **278 units**. Do not treat the zero-variance mapping check as proof that the metric definitions reconcile: a mapping check can validate product allocation while still using a different sales measure.
+
+**Resolution required before declaring November Actuals final:** inspect the underlying exports and workbook formulas for each marketplace, confirm the precise Amazon B2B arithmetic and Walmart Units Sold definition, reconcile product-level rows to the marketplace totals, and establish whether the 7,273 staging output is already net actuals under the defined source metrics or still contains order-sales figures. Keep the source report exports and reconciliation evidence. Do not overwrite the earlier calculations or feed a conflicting total into Demand until this check is complete.
+
+**Current documentation status:** Methodology and reported staging summary recorded on 2026-12-04; source-level reconciliation remains open. The live workbook has not been edited or independently verified by this repository update.
+
