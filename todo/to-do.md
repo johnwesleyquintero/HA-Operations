@@ -177,3 +177,36 @@ The following items remain recorded but are **not active priorities until the ne
 - [Wins](../wins/notable-wins.md) — completed outcomes and lessons worth preserving.
 - [AI Rules](../ai-rules.md) — evidence, authority, and documentation standards.
 - [Repository Command Center](../README.md) — navigation to live operational systems and references.
+
+---
+
+## Management Direction — Operations Team Meeting (2026-12-03 to 2026-12-04)
+
+**Source:** Gemini meeting notes and directive excerpts supplied by Wesley. This section records the latest dated direction and supersedes conflicting older execution language above where noted. It does not imply that planned channel exits or workbook corrections have already been completed.
+
+### TikTok Shop — pullback / planned 2027 discontinuation
+- **DIR-001 (2026-12-03):** Do not send additional inventory into TikTok Shop. Allow existing inventory to sell through / run out.
+- Justin's Dec 3 meeting direction was to pull back because of persistent pricing issues, lack of content conversion, and time required from Juls relative to channel profit; sell existing inventory and plan to discontinue TikTok in 2027, with Amazon as the focus.
+- The 2027 discontinuation is a plan, not a completed shop closure. Do not create new TikTok replenishment or proactive pricing work unless management changes direction.
+
+### Walmart assortment
+- **DIR-002 (2026-12-03):** Stop sending Premium Food Mill into Walmart; discontinue the Walmart offer after current stock runs out.
+- Wesley's Walmart product scope: Canning Kit, Compact FM, and Classic FM. Do not replenish Premium FM.
+
+### Logistics — AWD retained; benchmark DDP vs AGL
+- **DIR-003 (2026-12-04):** Retain AWD. Current management direction is that AWD's auto-fulfillment into FBA avoids the manual shipment workflow associated with 3PL/Flexport and is competitively priced enough that no wholesale AWD change is needed.
+- Do not blindly default to AGL for international freight. Benchmark AGL against DDP quotes from Rivera, Tactical, Leopard, and NTMK (providers identified by Maria). Compare service scope, destination, duties/tariffs, exclusions, and validity on a like-for-like basis.
+- DDP is a comparison route, not a selected provider or approved shipment reroute. Maintain a reusable shortlisted forwarder system for future needs.
+- This Dec 4 direction supersedes older R6 language proposing direct-to-FBA / 3PL execution as the immediate target. See [R6 project record](../projects/R6-logistics-optimization/R6-logistics-optimization.md).
+
+### Inventory Plan — Actuals tab
+- **DIR-004 (2026-12-04):** Update the Actuals tab three days after the first of each month across all marketplaces using actual 30-day unit sales net of deductions plus B2B sales, not order sales.
+- November staging used order sales and needs the product-level net-unit corrections and UK/Shopify exclusions documented in [the Nov 2026 reconciliation](../reports/2026-12-03-operations-meeting-and-november-actuals-reconciliation.md).
+- Do not treat repository documentation as proof that the live workbook was corrected. Verify the yellow Actuals input cells and Demand feed after the workbook update.
+
+### Latest supplied case ownership and operating log
+- TikTok PDP technical escalation: Case Register Row 19, owner Juls, ticket `202612021112500166`, Work In Progress; await TikTok Shop technical-team escalation. Wesley should not take the case back.
+- Row 18 is the prior regional issue record with follow-up now in Row 19. Row 15 Asana issue remains no resolution / no further action for Wesley.
+- The supplied Operational Log marks TC-001 through TC-004 verified (Nov monthly staging, Actuals tab update, style kit, and Walmart US filter AP-14). Reconcile TC-002's verified task status with the separately supplied outstanding net-unit correction requirement before treating the November Demand inputs as final.
+
+**Historical boundary:** The Nov 27 management direction and earlier R6/TikTok shipment priorities remain in the record as history; the Dec 3–4 directions above are the current supplied management direction as of this update.
