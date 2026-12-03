@@ -1,8 +1,22 @@
 # TikTok Shop — Retail Pricing & Promotion Playbook
 
 **Owner:** Wesley Quintero  
-**Last updated:** 2026-12-03  
-**Status:** Retail prices aligned to the promotion campaign sheet; fresh PDP verification pending
+**Last updated:** 2026-12-04  
+**Status:** Archived reference — TikTok pullback direction dated 2026-12-03; no new replenishment or proactive pricing work
+
+## Archive Status — Management Direction (2026-12-03)
+
+Justin directed the team to stop sending additional inventory into TikTok Shop, allow existing inventory to sell through, and plan to discontinue the channel in 2027. The stated reasons in the Dec 3 meeting notes were persistent pricing issues, lack of content conversion, and time required from Juls relative to channel profit.
+
+This playbook is retained as a historical record of the Retail + Promotion configuration, screenshots/observations, and the decision not to use List Price. It is not active operating guidance for new TikTok promotions. Do not initiate new TikTok pricing changes or replenishment from this document unless management changes direction. The planned 2027 discontinuation is not recorded as a completed shop closure.
+
+The prior examples remain historical:
+- Compact: Retail $57.99 / Promotion $39.99 after alignment to the campaign sheet.
+- Premium FM / 4-Disc: Retail $64.99 / Promotion $52.99.
+- Canning Kit: Retail $32.49 / Promotion $24.00.
+- Classic FM / ErgoHandle: Retail $59.99 / Promotion $47.99; earlier check showed a -20% strikethrough.
+
+The reported TikTok support context about range pricing and a 90-day reference involving TikTok Shop, Amazon, and Shopify is retained as support-reported context only. Do not generalize it into a confirmed platform rule beyond the support response and evidence on file.
 
 ## Purpose
 
