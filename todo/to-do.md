@@ -210,3 +210,11 @@ The following items remain recorded but are **not active priorities until the ne
 - The supplied Operational Log marks TC-001 through TC-004 verified (Nov monthly staging, Actuals tab update, style kit, and Walmart US filter AP-14). Reconcile TC-002's verified task status with the separately supplied outstanding net-unit correction requirement before treating the November Demand inputs as final.
 
 **Historical boundary:** The Nov 27 management direction and earlier R6/TikTok shipment priorities remain in the record as history; the Dec 3–4 directions above are the current supplied management direction as of this update.
+
+
+### November 2026 Actuals — source methodology addendum (2026-12-04)
+- Reporting window: Nov 1–30, 2026; reports pulled three days after Dec 1.
+- Supplied source totals: Amazon US 6,163; Amazon CA 292; Walmart US 405; TikTok 206; Shopify 207; Amazon UK skipped. Reported staging total: **7,273**.
+- Raw reports are stated to live in Monthly Sales Report Staging → Data Sources; `Product_Master_Key` maps SKUs/ASINs; Marketplace Reconciliation Summary is reported at 0 variance; staging is reported to feed HA Inventory Plan → Actuals.
+- **Reconciliation remains open:** this aggregate 7,273 summary conflicts with the earlier product-level net correction total of 6,995 (Amazon US 6,118; CA 290; Walmart 381; TikTok 206; Shopify previously blank). The newer Shopify source total is 207. Validate source exports, exact Amazon B2B field arithmetic, Walmart Units Sold definition, and product-level rollups before declaring November Actuals final or feeding Demand. See the [dated reconciliation addendum](../reports/2026-12-03-operations-meeting-and-november-actuals-reconciliation.md#addendum--november-2026-actuals-reporting-window-source-reports-and-staging-summary-2026-12-04).
+- Do not interpret 0 mapping variance as proof that the sales metric is correct; mapping completeness and metric correctness are separate checks.
