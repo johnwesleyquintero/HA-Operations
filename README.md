@@ -78,6 +78,7 @@ Use this section as the fast-access index. Links are grouped by **operational fu
 | Resource | Use |
 |---|---|
 | Operations Meeting — Weekly Agenda | [Open Agenda](https://docs.google.com/document/d/13w8--cLkRlGfX3xLJPxMbys6YOF40j0S-jwzVpMDoFo/edit?tab=t.0) — Weekly operations meeting agenda. |
+| Dec 3–4 Operations Meeting & Nov Actuals Reconciliation | [Open Record](reports/2026-12-03-operations-meeting-and-november-actuals-reconciliation.md) — Dated management direction, company directives, case/task snapshots, and net-unit corrections. |
 | Team L10 Meeting | [Open Meeting](https://meet.google.com/meet/cuv-dnug-fmg) — Weekly L10 meeting room. |
 | SOPs & Process Documentation | [Open SOP Folder](https://drive.google.com/drive/folders/16D9v8g-qMECYM8E95KxEJSPhMxwWHZGI) — Central SOP and process documentation folder. |
 
