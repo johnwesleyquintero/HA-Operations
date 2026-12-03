@@ -4,6 +4,15 @@ The primary daily update and activity record for Hungry Artisan operations. Add 
 
 ---
 
+## 2026-12-04 — Management direction, inventory actuals, and tracker updates
+
+- **December 3–4 Operations Team Meeting / company direction:** Recorded Justin's dated direction to stop TikTok replenishment and sell through existing inventory, plan TikTok discontinuation in 2027, stop Walmart Premium Food Mill replenishment and sell through remaining stock, retain AWD, and compare AGL with DDP freight options for future logistics decisions. See [meeting and November actuals reconciliation](../reports/2026-12-03-operations-meeting-and-november-actuals-reconciliation.md).
+- **Walmart assortment boundary:** Current Wesley-managed Walmart products are Canning Kit, Compact FM, and Classic FM. Premium FM is not to be replenished and is to be discontinued after current stock runs out.
+- **November Actuals reconciliation:** The staging sheet used order sales. DIR-004 requires net units; recorded product-level corrections and unverified-source exclusions in the reconciliation report. The live workbook must be checked to confirm the corrections before Demand consumes the values; this repository entry does not claim a live sheet edit.
+- **Case / task register snapshot:** Supplied Case Register: 2 active/open, 2 high priority, 0 stale, 9 closed, 82% resolution. Supplied Operational Log: TC-001 through TC-004 marked verified. Row 19 TikTok PDP technical escalation belongs to Juls; do not take it back. Row 15 remains no resolution / no further action for Wesley.
+- **Tracker style kit:** Supplied Operational Log reports the house style kit applied across the tracker. Palette and task details are recorded in the dated reconciliation report.
+- **TikTok pricing archive:** The Retail + Promotion playbook is now historical reference under the dated channel pullback direction; no new pricing work should be initiated from it unless management changes direction.
+
 ## Operational Snapshot
 
 | Metric | Current |
