@@ -1,7 +1,11 @@
 # R6 Recovery — AGL + AWD Cost Comparison
 
+> **ARCHIVED — R6 CLOSED 2026-12-04.** This recovery checklist is preserved as the historical work plan, not as a current task list. Wesley collected seven providers' rate cards, prepared the comparison for Justin, and closed the pending Matrix Fulfillment and PCLA follow-ups. Justin reviewed the comparison and retained AWD over the evaluated 3PL alternatives. No further R6 quote collection, 3PL outreach, or recovery actions are currently required from Wesley.
+>
+> The separate Dec 4 direction to benchmark future DDP offers against AGL while retaining AWD is a future logistics comparison, not a reopening of this recovery project. See the [final R6 project record](./R6-logistics-optimization.md) and [current priorities](../../todo/to-do.md).
+
 **Owner:** Wesley  
-**Purpose:** Give Justin a clear cost comparison of the current AGL + AWD setup versus using independent logistics.
+**Historical purpose:** Give Justin a clear cost comparison of the current AGL + AWD setup versus independent logistics. The objective was completed and closed on December 4, 2026.
 
 ## Main question
 
