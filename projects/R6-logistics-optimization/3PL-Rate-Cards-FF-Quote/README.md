@@ -1,14 +1,18 @@
-# 3PL / Forwarder Status Tracker — Nov 2026
+# 3PL / Forwarder Rate-Card Archive — R6 Closed (2026-12-04)
 
-> **Instructions:** Change Status with the dropdown or table update. Counts, colors, and filters update accordingly. Check **Shortlist** for providers selected for deeper comparison. Rate sheet links open the respective PDF/document in Google Drive.
+> **Current outcome:** Seven providers' rate cards were collected for R6. Wesley prepared the comparison for Justin; Justin reviewed it and retained **Amazon AWD** over the evaluated 3PL alternatives. Pending Matrix Fulfillment and PCLA follow-ups were closed. **No further 3PL outreach or rate-card collection is required from Wesley for R6.**
+>
+> This directory is now the evidence archive for the completed R6 comparison. The provider rows below preserve the original documents, quoted values, caveats, and historical follow-up notes. Their old Status / Still Need / Next Step fields are historical snapshots and must not be treated as current instructions. A rate-card or quote document is not itself a selected provider or approval to reroute shipments.
+>
+> **Separate future direction:** Retain AWD and, when future pricing is available, benchmark AGL against DDP offers from Rivera, Tactical, Leopard, and NTMK. This is a separate future comparison direction; it does not reopen R6 or restart 3PL outreach.
+>
+> **Status source:** Updated HA Reporting Hub TODO export supplied by Wesley on December 5, 2026, cross-read with the Dec 4 management direction.
 
 ---
 
-## Summary
+## Historical Summary — Nov 2026 Tracker Snapshot
 
-| Not contacted | Contacted | Followed up | RC Received | Quote Received | Shortlisted | Declined | Total |
-|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|
-| 0 | 0 | 2 | 6 | 4 | 0 | 0 | 12 |
+The original tracker summary showed 6 RC Received, 4 Quote Received, and 2 Followed up. These are historical document/status counts from that tracker version, not the current count of unique provider rate cards or a live queue. The current R6 outcome is recorded above.
 
 ---
 
