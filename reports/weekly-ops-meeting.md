@@ -1,6 +1,8 @@
-# Operations Meeting Summary
+# Operations Meeting Summary — Historical Draft (Nov 2026)
 
-Coverage: Inventory & supply/replenishment decisions; marketplace account and channel health; listing updates, A/B tests, and A+ content review; logistics and 3PL inbound status; Q4 Rock R6 shipment-cost comparison; R1/R2 support; blockers, decisions needed, and next-week commitments.
+**Record status:** This is a historical meeting-preparation draft from November 2026. Inventory, shipment, account, listing, and experiment values below are dated snapshots, not current live status. Recheck live systems before reusing any figures or actions.
+
+Coverage: Inventory & supply/replenishment decisions; marketplace account and channel health; listing updates, A/B tests, and A+ content review; logistics; future AGL-vs-DDP benchmarking; R1/R2 support; blockers, decisions needed, and next-week commitments.
 
 ## Live Operations Dashboards
 
@@ -31,7 +33,7 @@ Coverage: Inventory & supply/replenishment decisions; marketplace account and ch
   - Compact Food Mill — 2,784 units (PI FX261007)
   - Premium Food Mill — 5,898 units (PI FX261006)
 - Replenishment activity last 30 days includes the 1,000-unit Compact send completed today.
-- **R6 3PL rate-card work** remains the sole active priority (canonical status: 5 received / 3 awaiting). Draft comparisons exist; shortlist and recommendation still open. No live sheet changes without approval.
+- **R6 status (closed Dec 4):** Seven providers' rate cards were collected, the comparison was prepared for Justin, and Justin retained AWD over the evaluated 3PL alternatives. Matrix Fulfillment and PCLA follow-ups were closed. No further R6 3PL outreach or quote collection is required. See the [R6 close-out](../projects/R6-logistics-optimization/R6-logistics-optimization.md).
 
 ## 3. Account & Channel Health
 
@@ -65,10 +67,9 @@ Coverage: Inventory & supply/replenishment decisions; marketplace account and ch
 ## 5. Q4 Rocks Check-In — R6 and R1 / R2 Support
 
 **_R6 — Logistics optimization: Shipment Comparison_**
-- Collection closed at 5 formal rate cards.
-- 3 providers still awaiting (Suaid, Lansil, Matrix).
-- Draft comparisons and shortlist suggestions exist; recommendation still open.
-- No live sheet changes without approval.
+- **Closed Dec 4:** Seven providers' rate cards collected; comparison prepared for Justin; Justin reviewed it and retained AWD over the evaluated 3PL alternatives.
+- Matrix Fulfillment and PCLA follow-ups closed; no further R6 quote collection or 3PL outreach required.
+- Preserve the comparison and rate cards as reference material. The separate future direction is to benchmark AGL against DDP options from Rivera, Tactical, Leopard, and NTMK while retaining AWD; this does not reopen R6 or authorize a shipment reroute.
 
 **_R2 support: AB Test and Classic FM CTR Target_**
 
@@ -85,16 +86,16 @@ Coverage: Inventory & supply/replenishment decisions; marketplace account and ch
 - Inbound POs for the Food Mills are on track (ETA Nov 30).
 
 **Decisions & Blockers — 10 minutes:**
-- Confirm whether to chase Suaid / Estes before the Nov 30 quote expiry (only if approved).
-- Premium allocation sequence once the Nov 30 container lands in AWD (Amazon first, then Walmart once buffer exists).
+- Confirm current shipment-monitoring priorities against the live HA Shipping Tracker and current task export.
+- Keep the AWD operating path; only pursue the future AGL-vs-DDP comparison when current, comparable pricing is available.
 
 **Next Week Commitments — 5 minutes:**
 - Monitor Nov 30 arrivals and create follow-on shipments as AWD buffer allows.
-- Continue 3PL rate comparison and gap clarification.
+- Do not continue the completed R6 3PL rate comparison or restart provider follow-ups.
 - Monitor Compact TikTok PDP price update; continue VPN checks for live product pages as needed.
 - Pull clean CTR readouts where traffic is sufficient; avoid new tests during BFCM freeze.
 - Keep Stock Health + Replenishment Log as the daily/weekly control tower.
 
 ---
 
-***Maintenance: Just update the bullets and Images.***
+**Maintenance:** Refresh this document only when preparing a new meeting. Do not carry forward the historical Nov 2026 figures or actions without checking the live trackers and current task export.
