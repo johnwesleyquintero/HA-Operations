@@ -1,5 +1,9 @@
 # Consolidated Grok Operations Audits & Corrections Archive (Nov 20–25, 2026)
 
+> **Current-status correction — 2026-12-05:** The historical audits in this file preserve the state known on their original dates. The updated HA Reporting Hub TODO export supplied by Wesley records 35 tasks (33 Completed, 1 In Progress, 1 Not Started), seven providers' rate cards collected, the R6 comparison prepared for Justin, and Justin's decision to retain AWD over the evaluated 3PL alternatives. Matrix Fulfillment and PCLA follow-ups are closed; no further R6 3PL outreach is required. TC-031 (ongoing shipment monitoring) is In Progress; TC-024 (main-image CTR / brand-positioning text) is explicitly deferred. See [current priorities](to-do.md), [R6 project close-out](../projects/R6-logistics-optimization/R6-logistics-optimization.md), and [daily progress](../wins/daily-progress.md).
+>
+> **Interpretation boundary:** The Dec 4 direction to benchmark AGL against DDP offers from Rivera, Tactical, Leopard, and NTMK while retaining AWD is separate future logistics work. It does not reopen R6 or authorize a shipment reroute. Do not rewrite the dated audits below; apply this correction when summarizing current status.
+
 > **Purpose:** Single consolidated historical archive of Grok's independent operations audits, daily reviews, audit corrections, and the TikTok regional access follow-up handoff.
 > **Source files consolidated:**
 > - `todo/audit-corrections.md`
@@ -11,7 +15,7 @@
 > - `todo/2026-11-24-grok-audit.md`
 > - `todo/2026-11-25-grok-audit.md`
 >
-> **Canonical Status Rule:** The authoritative source of operational priorities and 3PL status remains the **Canonical 3PL status** section in [`to-do.md`](./to-do.md).
+> **Current Status Rule:** Use the current R6 closure and management-direction section in [`to-do.md`](./to-do.md), together with the latest live HA Reporting Hub TODO export, for current status. Dated audit entries below are historical snapshots.
 
 ---
 
