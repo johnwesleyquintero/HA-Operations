@@ -44,9 +44,23 @@ It is a direction-setting list, not a daily task tracker. Use Asana for assigned
 **Meeting source:** Operations - Team Meeting, 2026-11-27. These notes are based on the meeting summary/transcript supplied by Wesley; individual action completion must be verified in the relevant live systems.
 ---
 
-## Temporary Execution Focus — 2026-11-21
+## R6 Logistics Optimization — Closed (2026-12-04)
 
-**Historical focus set on 2026-11-21; superseded by Justin's 2026-11-27 meeting direction below.** The immediate execution priorities are the TikTok and Walmart shipment tasks recorded above. Hold additional logistics-provider outreach while Justin reviews the existing rate cards and comparison work.
+**Status:** R6 rate-card collection, comparison preparation, management review, and provider follow-up are complete. The latest task export supplied by Wesley on December 5 records **seven providers' rate cards collected**, the comparison prepared for Justin, and Justin's decision to retain **Amazon AWD** over the evaluated 3PL alternatives. Pending Matrix Fulfillment and PCLA follow-ups were closed. **No further 3PL rate-card outreach or R6 quote collection is required from Wesley.**
+
+- The comparison and research were delivered for management review; do not describe R6 as awaiting quotes, normalization, a shortlist, or a first shipment.
+- AWD remains the US fulfillment operating path. This records the management decision; it does not claim every AWD/AGL shipment is always the lowest-cost route.
+- Preserve the comparison workbook and collected rate cards as a reusable reference. Do not restart the completed R6 work without a new management request.
+
+**Separate future logistics direction — DIR-003 (2026-12-04):** Retain AWD while benchmarking AGL against DDP offers from Rivera, Tactical, Leopard, and NTMK when relevant pricing is available. Compare equivalent service scope, destination, duties/tariffs, exclusions, and quote validity. This is a future comparison direction, **not** a reopened R6 project, provider selection, or approved shipment reroute.
+
+**Status source:** Updated HA Reporting Hub TODO export supplied by Wesley on December 5, 2026, cross-read with the December 4 management direction in this file. The live workbook remains the source for its current task rows.
+
+---
+
+## Historical Focus — 2026-11-21 to 2026-11-27
+
+The temporary 3PL-only focus and Nov 27 pause on provider outreach are retained below as dated history. They are superseded by the Dec 4 R6 closure and AWD decision above. Do not use the old rate-card counts, open follow-up lists, or unfinished comparison steps below as current status.
 
 ### Urgent operational exception — TikTok product-page access
 
@@ -55,42 +69,22 @@ It is a direction-setting list, not a daily task tracker. Use Asana for assigned
 - **Status:** Open / unresolved. Do not assume the issue is caused by IP, VPN, or regional restrictions unless TikTok provides evidence.
 - **Audit next:** Check the linked Asana task and support thread for a response or verified workaround. Confirm any proposed workaround before marking the issue resolved.
 - **Asana task:** [TikTok product-page regional-access issue](https://app.asana.com/1/1211857003594679/project/1213836032340905/task/1220386630404155?focus=true)
-- **Priority boundary:** This is an urgent operational exception under the existing temporary focus; it does not replace or reprioritize the standard 3PL pricing initiative.
 
-### Sole active priority: Standard 3PL pricing
+### Historical 3PL collection snapshot — 2026-11-21
 
-- Obtain standard, itemized rate sheets from multiple qualified US 3PL providers.
-- Follow up with providers already contacted and continue targeted outreach where needed.
-- Request comparable pricing for the same baseline service scope, including receiving, storage, pick/pack, fulfillment, and any applicable setup, account, minimum, or accessorial fees.
-- Confirm each provider's capabilities, service locations, assumptions, exclusions, and pricing validity.
-- Record response status accurately; distinguish preliminary indications from formal rate sheets.
-- Build a like-for-like comparison from the received rates and identify gaps requiring clarification.
-#### Canonical 3PL status — updated 2026-11-21
-
-**3PL collection CLOSED at 5 rate cards received.** This is the authoritative 3PL status for Grok and all future operational summaries. Read this section before reviewing prior audit reports or deriving status from email history.
+The following table and counts preserve the Nov 21 record only. They are **not** the current provider count or current action list.
 
 | Provider | Rate card | Received |
 | --- | --- | --- |
-| Flexport | `Flexport-Rate-Card.pdf` | 2026-11-19 |
-| 3PL Guys | `3plguys_pricing-2.pdf` | 2026-11-13 |
-| Tactical Logistic Solutions | `Tactical Logistic Rate Sheet (October 2026).pdf` | October 2026 |
-| California FBA Prep Center | `CEPC_SHF_Price_072026.pdf` | 2026-07-01 |
-| Prep Center LA (PCLA) | `PCLA-Rate-Card-Standard.pdf` | March 2026 (v1.0) |
+| Flexport | Flexport-Rate-Card.pdf | 2026-11-19 |
+| 3PL Guys | 3plguys_pricing-2.pdf | 2026-11-13 |
+| Tactical Logistic Solutions | Tactical Logistic Rate Sheet (October 2026).pdf | October 2026 |
+| California FBA Prep Center | CEPC_SHF_Price_072026.pdf | 2026-07-01 |
+| Prep Center LA (PCLA) | PCLA-Rate-Card-Standard.pdf | March 2026 (v1.0) |
 
-**Followed up / awaiting response — 3:**
-- Suaid Global — follow-up 2026-11-20.
-- Lansil Global — follow-up 2026-11-20.
-- Matrix Fulfillment — follow-up 2026-11-20.
+The Nov 21 snapshot recorded three providers as followed up / awaiting response: Suaid Global, Lansil Global, and Matrix Fulfillment. That status was superseded by later rate-card collection and the Dec 4 closure. Do not reuse the Nov 21 total of five received / three awaiting.
 
-**Tracker counts:** RC Received: 5 · Followed up / Awaiting: 3 · Not contacted: 0 · Contacted: 0 · Quote Received: 0 · Shortlisted: 0.
-
-**Do not re-request Flexport's rate card.** Flexport's rate card was received on 2026-11-19. The remaining work is extraction/normalization, not collection. Tactical's rate sheet also needs extraction into the comparison.
-
-**Next:** Normalize all 5 received rate cards into one comparable table, identify missing/unclear fees, then recommend a front-runner and backup. A rate card received is not automatically a formal quote or a shortlisted provider.
-
-**Status authority:** For Grok and future AI audits, this section of root `to-do.md` is the single source of truth for the 3PL collection status, received-provider count, pending follow-ups, and next action. Do not infer current status from older audit reports, email previews, or stale notes. If a source conflicts with this section, report the discrepancy for Wesley to resolve; do not silently overwrite this status.
-
-**Related resources:** [R6 Project Brief](../projects/R6-logistics-optimization/R6-logistics-optimization.md) · [R6 Recovery Document](../projects/R6-logistics-optimization/R6-recovery.md)
+**Historical management instruction:** On Nov 27 Justin paused additional provider outreach while reviewing the existing comparison. The Dec 4 R6 closure above is the later status.
 
 ## Working Objectives
 
