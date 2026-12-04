@@ -74,6 +74,25 @@ A win should describe the problem, what changed, and the evidence or reported ou
 
 **Record type:** User-provided operational tracker evidence; retrospective milestone.
 
+### R6 logistics comparison — seven providers reviewed; AWD retained
+
+**Date recorded:** 2026-12-05  
+**Decision date:** 2026-12-04
+
+**Problem:** HA needed a documented comparison of the existing Amazon logistics path against independent 3PL alternatives, with provider pricing and service differences visible for management review.
+
+**Work completed:** Wesley collected rate cards from seven providers and prepared the comparison for Justin's review. The work preserved the provider documents and comparison as reusable reference material rather than treating every rate card as a complete, like-for-like quote.
+
+**Outcome:** Justin reviewed the comparison and chose to retain **Amazon AWD** over the evaluated 3PL alternatives. Pending Matrix Fulfillment and PCLA follow-ups were closed. No further R6 3PL quote collection or provider outreach is required from Wesley.
+
+**Boundary:** This records the completed R6 research and management decision. It does not claim quantified savings, prove AWD is always the lowest-cost route, select a freight forwarder, or approve a shipment reroute. The separate future direction to benchmark AGL against DDP options while retaining AWD is not a reopening of R6.
+
+**Evidence:** Updated HA Reporting Hub TODO export supplied by Wesley on December 5, 2026; related records: [R6 project close-out](../projects/R6-logistics-optimization/R6-logistics-optimization.md), [rate-card archive](../projects/R6-logistics-optimization/3PL-Rate-Cards-FF-Quote/README.md), and [current priorities](../todo/to-do.md).
+
+**Record type:** User-reported completed project outcome and management decision; no independent audit of all provider source documents performed in this documentation update.
+
+---
+
 ## How to Maintain This Log
 
 - Record outcomes after they are completed, not when they are merely planned.
