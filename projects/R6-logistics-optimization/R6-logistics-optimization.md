@@ -3,6 +3,19 @@
 **Owner:** Wesley Quintero  
 **Due:** December 31, 2026
 
+
+## Final Outcome — R6 Closed (2026-12-04; reconciled 2026-12-05)
+
+**Project status: COMPLETED / CLOSED.** Wesley collected seven providers' rate cards, prepared the comparison for Justin's review, and closed the pending Matrix Fulfillment and PCLA follow-ups. Justin reviewed the comparison and chose to retain **Amazon AWD** over the evaluated 3PL alternatives. No further 3PL rate-card outreach, quote collection, or R6 comparison work is currently required from Wesley.
+
+- **Decision:** Retain AWD as the US fulfillment operating path.
+- **Completed work:** Provider rate-card collection, comparison preparation/review, and closure of the pending R6 follow-ups.
+- **Preserved asset:** The rate cards and comparison remain useful reference material for future logistics decisions.
+- **Boundary:** This decision does not mean every AWD/AGL movement is always the lowest-cost option, and it does not authorize a shipment reroute.
+- **Separate future direction:** Justin also directed a future like-for-like benchmark of AGL against DDP offers from Rivera, Tactical, Leopard, and NTMK while retaining AWD. That is a separate future comparison direction, not a reopening of R6 or a reason to resume 3PL outreach.
+
+**Status evidence:** Updated HA Reporting Hub TODO export supplied by Wesley on December 5, 2026, and the December 4 management direction recorded in todo/to-do.md. Provider rate-card count is recorded as seven at provider level; individual PDFs/quotes in the historical tracker may represent multiple documents per provider.
+
 **WHY THIS ROCK EXISTS**  
 Hungry Artisan ships all inventory from China to the US, CA, and UK through a single freight forwarder — AGL (Amazon Global Logistics). No competitive quoting process exists. Every shipment is booked at AGL's rate with no market comparison, no visibility into alternatives, and no documented cost analysis.
 
@@ -17,7 +30,7 @@ The face-value savings from alternative forwarders may be partially offset by Am
 
 ## Management Conclusion — Operations Team Meeting (2026-12-04)
 
-**Status:** Direction updated; no new forwarder or route selected.
+**Historical meeting note (2026-12-04):** The AWD operating decision and future DDP-vs-AGL comparison direction are recorded below. The final R6 closure is stated at the top of this document.
 
 ### AWD decision
 - Retain AWD. Justin's current direction is that AWD auto-fulfills inventory into FBA, avoids the manual workflow associated with a 3PL / Flexport path, and is competitively priced enough that no wholesale AWD change is needed.
@@ -37,7 +50,7 @@ The face-value savings from alternative forwarders may be partially offset by Am
 ### Project status and source boundary
 The R6 objective is now to preserve a practical, reusable freight comparison and benchmark DDP against AGL while retaining AWD. The older milestones and scenario analysis below are historical project framing and should not be read as current authorization to implement direct-to-FBA, 3PL distribution, or AWD elimination.
 
-**Source:** December 4, 2026 management direction supplied by Wesley from the Operations Team Meeting and Company Directives register. Provider names and decision wording have not been independently confirmed against provider quotes in this repository update.
+**Source:** December 4, 2026 management direction supplied by Wesley and the updated task export supplied December 5. The seven-provider rate-card collection and R6 closure are user-supplied operational status; this repository update does not independently re-audit every provider PDF or the live comparison workbook.
 
 ---
 
