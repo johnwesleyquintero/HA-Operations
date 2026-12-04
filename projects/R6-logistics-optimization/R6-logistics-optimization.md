@@ -20,12 +20,14 @@
 
 The original problem statement, initial assumptions, Nov 27 review, price-mapping stages, unchecked action lists, milestones, and routing scenarios below preserve the project's development. They are not current instructions or evidence that those older deliverables remain open. The final R6 outcome is stated above; use the separate future DDP-vs-AGL direction only when management requests that comparison.
 
+### Original Problem Statement (October 2026 — Historical)
+
 **WHY THIS ROCK EXISTS**  
 Hungry Artisan ships all inventory from China to the US, CA, and UK through a single freight forwarder — AGL (Amazon Global Logistics). No competitive quoting process exists. Every shipment is booked at AGL's rate with no market comparison, no visibility into alternatives, and no documented cost analysis.
 
 The face-value savings from alternative forwarders may be partially offset by Amazon ecosystem benefits — inbound placement fee waivers, AGL's discounted rates vs. market, and AWD auto-replenishment. Those benefits are real and must be quantified before any routing decision is made. This rock is the infrastructure and research work that makes an informed 2027 logistics decision possible.
 
-**SUPPORTING DATA**
+**Original Supporting Data at Project Start**
 - Current inbound freight: all shipments booked through AGL — no alternative quotes obtained to date
 - Markets: China > US (AWD), China > CA (Vancouver FBA), China > UK (SSD Logistix)
 - Amazon ecosystem benefits at risk if routing changes: inbound placement fee waivers ($0.27-$1.58/unit), AGL discount vs market rate (estimated 10-20%), AWD auto-replenishment
