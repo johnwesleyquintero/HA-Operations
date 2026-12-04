@@ -22,10 +22,13 @@
    - Verify important figures against their source tabs or systems.
    - Clearly label unknown, pending, estimated, or unverified information. Do not silently treat missing data as zero.
 
-3. **Export the PDF**
+3. **Export the PDF and JSON**
    - Export the finished `Weekly Operations Report` presentation as a PDF.
    - Check that the PDF is readable, complete, correctly paginated, and includes the reporting period.
    - Prefer a consistent landscape layout and print settings established in the workbook.
+   - If the Apps Script JSON export is implemented and validated, use **HA Ops Tools → Open Ops Sidebar → Download JSON (GitHub)** to export the structured report snapshot.
+   - Confirm the JSON filename uses the same ISO Week Of date as the PDF and Markdown record; inspect the file and verify it is valid JSON before archiving.
+   - The JSON export preserves displayed cell values as strings; it is a presentation snapshot, not a normalized numeric data feed.
 
 4. **Email for review**
    - Email the PDF to the **Wesley Ops** inbox each week.
@@ -35,8 +38,9 @@
 5. **Archive in HA-Operations**
    - Save the verified PDF in `reports/weekly-operations/` using a date-based filename, for example:
      `weekly-operations-report-YYYY-MM-DD.pdf`.
-   - Keep the Markdown weekly record concise: summarize material changes, risks, blockers, decisions needed, and next actions; link to the PDF rather than embedding screenshots.
-   - Preserve the PDF as the visual record of what was presented that week. Do not overwrite an earlier weekly report.
+   - When available, save the matching JSON file beside it as `weekly-operations-report-YYYY-MM-DD.json`.
+   - Keep the Markdown weekly record concise: summarize material changes, risks, blockers, decisions needed, and next actions; link to both artifacts rather than embedding screenshots.
+   - Preserve the PDF as the visual record and the JSON as its structured companion. Do not overwrite an earlier weekly report.
 
 ## Snapshot and history rules
 
@@ -56,10 +60,11 @@
 
 ## Current implementation boundary
 
-This document defines the intended reporting and archive workflow. It does **not** claim that the `SH-01` layout, formulas, external imports, snapshot tab, PDF export, or Apps Script automation have already been implemented or tested. Mark those steps complete only after they are verified in the live workbook.
+This document defines the intended reporting and archive workflow. It does **not** claim that the `SH-01` layout, formulas, external imports, snapshot tab, PDF export, or Apps Script JSON download have already been implemented or tested. The JSON export design and validation requirements are documented separately in [Weekly Operations Report — JSON Export for GitHub](./weekly-operations-report-json-export.md). Mark those steps complete only after they are verified in the live workbook.
 
 ## Related resources
 
+- [Weekly Operations Report — JSON Export for GitHub](./weekly-operations-report-json-export.md)
 - [HA Reporting Hub](https://docs.google.com/spreadsheets/d/14RJd1ChEe8JbpyNPA4x30BNR7VysFLEpLHQUpjElOKs/edit?gid=926197460#gid=926197460)
 - [Weekly operations meeting/report template](./weekly-ops-meeting.md)
 - [HA-Operations repository index](../README.md)
