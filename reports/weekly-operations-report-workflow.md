@@ -2,6 +2,7 @@
 
 **Workbook:** HA Reporting Hub — `Weekly Operations Report` tab (`SH-01`)  
 **Apps Script source:** [`reports/weekly-report/`](./weekly-report/)  
+**Workbook architecture and change history:** [HA Reporting Hub — Workbook Architecture](./workbook-operations-architecture.md)  
 **PDF archive:** `reports/weekly-operations/`  
 **JSON archive:** `reports/weekly-report/data/`  
 **Purpose:** Produce one reviewed weekly operations presentation, export it as a PDF and structured JSON snapshot, and preserve both without manually capturing screenshots.
@@ -56,15 +57,24 @@
 - Check that external imports have refreshed before exporting. If a source is unavailable, identify the gap rather than presenting stale data as current.
 - Treat the JSON export's error/loading scan as a safeguard, not a substitute for reviewing source freshness, mapped ranges, and business meaning.
 
-## Implementation status and limits
+## Implementation status and live verification
 
-The Apps Script source is now maintained in [`reports/weekly-report/`](./weekly-report/), and a dated JSON snapshot is committed under its `data/` subdirectory. The source includes PDF export, guarded Feed backup, JSON export, and payload validation.
+The Apps Script source is maintained in [`reports/weekly-report/`](./weekly-report/), and dated JSON snapshots are committed under its `data/` subdirectory.
 
-Repository presence and a parseable JSON artifact do **not** by themselves prove that the Apps Script is deployed or that the live Google Sheets sidebar and browser downloads have passed end-to-end testing. The current date normalizer also falls back to today's date when Week Of is blank or unparseable; this should be changed to a fail-closed validation before relying on the filename as a guaranteed reporting-period identifier. See the [Apps Script README and validation notes](./weekly-report/README.md).
+On **December 5, 2026**, Wesley manually tested all three actions in the live Google Sheets sidebar and confirmed that each worked:
+
+- **Download Weekly Report (PDF)**
+- **Cache / Backup Feed**
+- **Download JSON (GitHub)**
+
+This confirms a live functional test of the sidebar actions, in addition to repository-level source inspection and JSON parsing. It does not claim a separate audit of every workbook formula, source mapping, or underlying data value. The workbook's recorded changes and functional layers are summarized in [HA Reporting Hub — Workbook Architecture](./workbook-operations-architecture.md).
+
+One code-level limitation remains documented in the [Apps Script README](./weekly-report/README.md): the current date normalizer falls back to today's date when Week Of is blank or unparseable. This should be changed to fail-closed validation before relying on the filename as a guaranteed reporting-period identifier.
 
 ## Related resources
 
 - [HA Ops Tools Apps Script source and JSON snapshots](./weekly-report/)
+- [HA Reporting Hub — Workbook Architecture & Change History](./workbook-operations-architecture.md)
 - [HA Reporting Hub](https://docs.google.com/spreadsheets/d/14RJd1ChEe8JbpyNPA4x30BNR7VysFLEpLHQUpjElOKs/edit?gid=926197460#gid=926197460)
 - [Weekly operations meeting/report template](./weekly-ops-meeting.md)
 - [Reports index](./README.md)
