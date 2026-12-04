@@ -2,7 +2,7 @@
 
 Source files for the container-bound Apps Script project attached to **HA Case | Ops Tracker** / HA Reporting Hub.
 
-This directory contains the Apps Script source and the structured JSON report snapshots exported from the `Weekly Operations Report` tab (`SH-01`).
+This directory contains the Apps Script source and the structured JSON report snapshots exported from the `Weekly Operations Report` tab (`SH-01`). The wider workbook structure and its 14-entry change history are documented in [HA Reporting Hub — Workbook Architecture](../workbook-operations-architecture.md).
 
 ## Project files
 
@@ -47,7 +47,7 @@ Table ranges use the first row as headers, except the A/B experiment range, whic
 
 The current date normalizer falls back to the current date when the Week Of cell is blank or cannot be parsed. A blank value is not currently treated as an error by `findInvalidExportValues_()`, so an export could receive a plausible but incorrect date-based filename. The export should eventually **fail closed** when Week Of is missing or invalid rather than silently substituting today's date.
 
-The validator also checks values included in the assembled payload; it does not independently prove that every mapped range, header, or report section matches the live workbook layout. Range mapping and the browser download still require verification in the actual spreadsheet.
+The validator also checks values included in the assembled payload; it does not independently prove that every mapped range, header, or report section matches the live workbook layout. The live sidebar actions have been manually tested, but that is not a separate audit of every mapping or business value.
 
 ## Snapshot archive
 
@@ -57,10 +57,16 @@ Store JSON snapshots in `reports/weekly-report/data/` with the date in the filen
 
 Keep each dated snapshot immutable once issued. If a correction is required, preserve the original and create a clearly identified revised snapshot or document the correction in the corresponding weekly record.
 
-The first committed snapshot is [weekly-operations-report-2026-11-30.json](./data/weekly-operations-report-2026-11-30.json).
+The committed snapshot is [weekly-operations-report-2026-11-30.json](./data/weekly-operations-report-2026-11-30.json). Its eight top-level sections include metadata, KPIs, inventory and supply, account/channel health, listing updates and A/B tests, open cases, pending approvals, and priorities.
 
-## Verification boundary
+## Verification status
 
-The source files and one JSON snapshot are present in this repository. The committed JSON snapshot parses as valid JSON and contains all eight expected top-level sections. Repository inspection does **not** prove that the Apps Script has been deployed to the live workbook or that PDF/JSON browser downloads have been tested end-to-end. Record those as verified only after testing in Google Sheets.
+On **December 5, 2026**, Wesley manually clicked and tested all three actions in the live Google Sheets sidebar and confirmed they worked:
+
+- **Download Weekly Report (PDF)**
+- **Cache / Backup Feed**
+- **Download JSON (GitHub)**
+
+This user-confirmed live test supplements the repository checks: the committed JSON parses as valid JSON and contains all eight expected top-level sections. It verifies the three sidebar actions, not every workbook formula, source range, header mapping, or underlying business value.
 
 For the weekly review, export the PDF and JSON from the same reviewed report state. The PDF is the visual record; the JSON is its structured companion. See the [weekly export and archive workflow](../weekly-operations-report-workflow.md).
