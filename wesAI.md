@@ -98,7 +98,7 @@ Keep updates concise, dated, linked to evidence, and honest about what changed. 
 
 - [HA-Operations README / command center](README.md)
 - [AI Rules](ai-rules.md)
-- [Canonical priorities and 3PL status](todo/to-do.md)
+- [Current priorities and R6 closure](todo/to-do.md)
 - [Daily progress log](wins/daily-progress.md)
 - [Notable wins](wins/notable-wins.md)
 - [R6 Logistics Optimization](projects/R6-logistics-optimization/)
