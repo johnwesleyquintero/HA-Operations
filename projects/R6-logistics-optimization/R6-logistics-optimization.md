@@ -1,4 +1,4 @@
-# Logistics Optimization: Multi-Forwarder Quoting System + First Cost Analysis
+# R6 Logistics Optimization — Completed Rate-Card Comparison & AWD Decision
 
 **Owner:** Wesley Quintero  
 **Due:** December 31, 2026
