@@ -6,8 +6,8 @@ This folder contains working documents for defined Hungry Artisan projects. Use 
 
 | Document | Purpose |
 |---|---|
-| [R6 — Logistics Optimization](./R6-logistics-optimization/R6-logistics-optimization.md) | Rock scope, milestones, success criteria, and supporting context. |
-| [R6 — Recovery Document](./R6-logistics-optimization/R6-recovery.md) | Recovery plan, provider outreach, and comparison workflow. |
+| [R6 — Logistics Optimization (Closed Dec 4, 2026)](./R6-logistics-optimization/R6-logistics-optimization.md) | Completed provider rate-card collection, comparison, AWD decision, and preserved historical analysis. |
+| [R6 — Recovery Document (Archived)](./R6-logistics-optimization/R6-recovery.md) | Historical recovery checklist retained for context; not an active task list. |
 | [Sales Summary — U.S. Geographic Distribution Follow-up](./shipment-sales/sales-summary-geographic-breakdown.md) | Track Victoria's requested U.S.-only map, Portland region correction, and Region/State percentage tables by SKU and total. |
 | [TikTok Shipment Label Workaround — Label Resizer Tool](./label-resizer/tiktok-shipment-label-workaround.md) | Reference the label-resizing workaround and its validation checks for TikTok shipment labels. |
 | [Auditing & Reimbursements — Project Plan](./auditing-reimbursements/PROJECT_PLAN.md) | In-house reimbursement pilot plan, audit workflows, and benchmark data. |
