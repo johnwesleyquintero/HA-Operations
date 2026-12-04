@@ -4,6 +4,14 @@ The primary daily update and activity record for Hungry Artisan operations. Add 
 
 ---
 
+## 2026-12-05 — R6 closure and task-status reconciliation
+
+- **R6 logistics optimization closed:** Updated task export records seven providers' rate cards collected, comparison prepared for Justin, and Justin's decision to retain AWD over the evaluated 3PL alternatives. Pending Matrix Fulfillment and PCLA follow-ups are closed; no further R6 3PL outreach or quote collection is required from Wesley. The comparison and rate cards remain archived as reusable references.
+- **Separate future logistics direction:** Retain AWD while benchmarking AGL against DDP options from Rivera, Tactical, Leopard, and NTMK when relevant pricing is available. This is separate from the completed R6 project and is not approval to reroute shipments.
+- **Updated task export:** 35 tracked tasks — 33 Completed, 1 In Progress, 1 Not Started. TC-031 (monitor ongoing shipments) is In Progress; TC-024 (main-image CTR / brand-positioning text) is Not Started and explicitly deferred. All other task records are Completed.
+- **Reporting Hub implementation:** TC-032 through TC-035 are marked Completed — Verified in the updated task export. Wesley manually tested all three Apps Script sidebar actions: PDF export, Feed backup, and JSON export. Implementation and workbook architecture documentation are maintained under reports/.
+- **Source alignment:** Updated the current priority record, R6 project brief/recovery file, provider rate-card archive, and WesAI context. Dated audit snapshots remain unchanged as historical evidence.
+
 ## 2026-12-04 — Management direction, inventory actuals, and tracker updates
 
 - **December 3–4 Operations Team Meeting / company direction:** Recorded Justin's dated direction to stop TikTok replenishment and sell through existing inventory, plan TikTok discontinuation in 2027, stop Walmart Premium Food Mill replenishment and sell through remaining stock, retain AWD, and compare AGL with DDP freight options for future logistics decisions. See [meeting and November actuals reconciliation](../reports/2026-12-03-operations-meeting-and-november-actuals-reconciliation.md).
@@ -19,33 +27,32 @@ The primary daily update and activity record for Hungry Artisan operations. Add 
 
 | Metric | Current |
 |---|---:|
-| Completed tasks recorded | 31 |
-| Active workstreams | 3 |
-| 3PL rate cards received | 5 |
-| Providers awaiting rates | 3 |
+| Tracked tasks | 35 |
+| Completed tasks | 33 |
+| In Progress | 1 |
+| Not Started | 1 |
+| R6 provider rate cards collected | 7 |
+| R6 status | Closed — AWD retained |
 
-*The 3PL counts below follow the canonical `todo/to-do.md` record pending reconciliation; the rate-card folder README currently differs (6 received / 2 followed up). Snapshot figures are cumulative, not daily completions.*
+*Task counts and R6 outcome reflect the updated HA Reporting Hub TODO export supplied by Wesley on Dec 5, 2026. TC-031 is the remaining in-progress task; TC-024 is explicitly deferred. Historical provider counts in older audits and tracker snapshots are not current.*
 
 ---
 
 ## Current Status
 
 <details>
-<summary><strong>To-do</strong></summary>
+<summary><strong>To-do / deferred</strong></summary>
 
-- Complete downstream TikTok FBT and Walmart WFS shipment creation for the two MCD-confirmed 96-unit pallets; post a Slack update to Justin after creation. MCD quantity confirmation is complete; shipment creation remains separate and open.
-- Verify and record the Premium Food Mill inbound status for FX261006: the Nov 30 audit cites the HA Shipping Tracker (last updated Nov 29) as On the water with ETA Nov 30; no post-ETA arrival confirmation surfaced. Check live Amazon inbound records before closing.
-- Prepare the existing 3PL Rate Comparison for Justin's review: validate formulas, equivalent service scope, and delivery costs to Amazon distribution destinations; keep quoted, modeled, assumed, excluded, and unknown amounts distinct. Hold further provider outreach unless Justin changes direction.
-- Keep the canonical 5 received / 3 awaiting 3PL status and the rate-card folder's 6 received / 2 followed-up discrepancy visible; monitor incoming replies, but do not send new provider inquiries or mark a provider shortlisted/selected without management approval.
-- Investigate the TikTok customer-facing price discrepancy Justin raised on Nov 27; compare per-variant Seller Center and PDP prices and raise the issue with TikTok Shop Support. Keep this separate from the unresolved regional product-page access issue and VPN workaround.
-- Respond to Nox's Nov 30 weekly A/B & CVR report request with a fresh Manage Experiments readout (confidence/CTR by variant), Canning Kit live status/experiment ID, Compact stock status, and Nov 20–27 coupon/deal status; verify Amazon UK Seller Central access.
+- **TC-024 — Main-image CTR impact tracking & brand-positioning text application:** Not Started; explicitly deferred pending meeting/reprioritization. Resume only when reprioritized and wording is confirmed.
+- R6 provider collection, comparison preparation, and Matrix/PCLA follow-ups are closed. Do not restart 3PL outreach from older audit recommendations.
+- Future logistics direction is to retain AWD and benchmark AGL against DDP options when relevant pricing becomes available; no shipment reroute or provider selection is authorized by that direction.
 
 </details>
 
 <details>
 <summary><strong>In Progress</strong></summary>
 
-- **R6 logistics optimization:** At the Nov 27 Operations Team Meeting, Justin directed a pause on additional provider outreach while he reviews the existing rate cards, freight comparisons, formulas, and source data; immediate priority shifted to TikTok/Walmart shipment execution. Justin flagged missing delivery-cost data to Amazon distribution destinations, so the apparent Amazon cost advantage is not decision-ready until formulas, equivalent service scope, and destination-delivery costs are validated. Nox assisted with data normalization; validate mapped values against source rate cards and internal records, and do not treat missing charges as zero. No shortlist, provider selection, or routing change is approved. Canonical todo/to-do.md remains **5 received / 3 awaiting**, while the rate-card folder README shows **6 received / 2 followed up**; Gemini's six-card meeting-note count and provider-name spellings remain unreconciled. Suaid clarifications remained unanswered in the last recorded audit; its stated freight-estimate validity date of Nov 30 has passed, but no extension or refreshed estimate surfaced in this run, so current validity is unknown. External gap-closure outreach remains paused. The last recorded Asana update said the R6 first-shipment milestone was not started. See the [R6 management review](../projects/R6-logistics-optimization/R6-logistics-optimization.md), [canonical priorities and meeting actions](../todo/to-do.md), and [R6 Asana task](https://app.asana.com/1/1211857003594679/project/1213836032340905/task/1219001306293053).
+- **TC-031 — Monitor ongoing shipments:** In Progress. Update status across relevant files for existing POs and replenishment. Target date remains TBA; use the HA Shipping Tracker and live marketplace/carrier records to verify changes before closing.
 - **TikTok/Walmart shipment execution:** MCD pallet quantities are now confirmed as 1 pallet each: Compact Food Mill (ASIN B0DZ74BS2D), 12 cases × 8 = 96 units for TikTok FBT; Premium Food Mill (ASIN B0DVGW1DPG), 16 cases × 6 = 96 units for Walmart WFS. Walmart MCD fees shown in Wesley's supplied screenshot: $22.40 processing + $102.76 transportation = $125.16 total; estimated delivery Dec 11, 2026. TikTok Seller Center login access was restored by flushing DNS. Downstream shipment creation/status in TikTok FBT and Walmart WFS remains to be verified. See the [MCD confirmations and remaining actions](../todo/to-do.md).
 - **TikTok product-page access and pricing:** The Nov 26 variation-level promotion update showed Classic/Premium at expected prices on the prior check, with Compact still under monitoring. On Nov 27, Justin flagged a separate customer-facing price discrepancy; keep that pricing issue separate from regional access. For regional access, TikTok Support has now provided three negative responses/constraints: it could not troubleshoot further or manually override the availability result and requested a check from someone physically in the US; the customer-facing PDP returns “The product is not currently available in your country or region”; and TikTok said the account region cannot be changed without 60 days of recent US use. Wesley also reports that the PDP is accessible through the operations@ session but not his wesley@ session; the reason for this difference is unconfirmed. Wesley has completed the investigation, available troubleshooting, support follow-up, and Asana documentation. Do not repeat the same case without new evidence or a materially different escalation path. Remaining PDP verification should be handed to an authorized US-session or US-based person. Wesley will not use VPN to bypass the restriction. See the [issue record](../issues/tiktok-product-page-region-access/README.md) and [Asana task](https://app.asana.com/1/1211857003594679/project/1213836032340905/task/1220386630404155?focus=true).
 
