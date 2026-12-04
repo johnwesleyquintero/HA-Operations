@@ -26,7 +26,9 @@ It is a direction-setting list, not a daily task tracker. Use Asana for assigned
 **Remaining execution:** Verify downstream shipment creation and subsequent status in TikTok Shop / FBT and Walmart WFS. Do not treat MCD pallet confirmation as proof of shipment creation, dispatch, or delivery.
 
 
-## Management Direction — Operations Meeting (2026-11-27)
+## Historical Management Direction — Operations Meeting (2026-11-27)
+
+> This section preserves the Nov 27 instruction and shipment priorities as history. The R6 status and Dec 4 AWD decision are updated in the later [R6 closure section](#r6-logistics-optimization--closed-2026-12-04); do not treat the Nov 27 rate-card count or provider-review queue as current.
 
 **Immediate execution**
 - Create TikTok shipments for Compact Food Mill and Premium Food Mill using the agreed 96-unit pallet configurations.
@@ -162,7 +164,7 @@ The following items remain recorded as deferred or awaiting reprioritization. Th
 - **Independent audit:** Grok audits this file and the underlying evidence, and checks whether relevant repository documentation remains aligned with current live trackers, this priority list, and `wins/daily-progress.md`. It flags stale or conflicting documents with source evidence and recommended corrections; ChatGPT owns follow-through on updates. Grok's default HA-Operations write permission is limited to files inside `todo/`; it must not edit this file or any other file outside that directory unless Wesley explicitly authorizes the specific change. Grok does not change operational priorities.
 - Add only meaningful outcomes, initiatives, or unresolved improvements.
 - Keep small execution tasks in Asana or the relevant tracker.
-- Keep the temporary priority aligned with the latest management direction; revisit it at the next meeting.
+- Keep current management direction, this priority record, and the latest task export aligned. Revisit only when new evidence or management direction changes the sequence.
 - Do not mark work complete without evidence from the appropriate source.
 - Move completed outcomes to [Wins](../wins/notable-wins.md) when the result is verified.
 
