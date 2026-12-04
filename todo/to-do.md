@@ -88,7 +88,7 @@ The Nov 21 snapshot recorded three providers as followed up / awaiting response:
 
 ## Working Objectives
 
-These remain part of the broader operations scope, but are not active improvement priorities during the temporary 3PL-only focus unless an urgent issue or management direction requires action.
+These are standing operating objectives. Their execution order follows the latest management direction and the current task tracker; the completed R6 3PL comparison is not an active improvement priority.
 
 ### 1. Maintain marketplace health and issue visibility
 
@@ -108,7 +108,7 @@ These remain part of the broader operations scope, but are not active improvemen
 - Validate assumptions, shipment inputs, service scope, and quoted versus modeled costs.
 - Identify viable alternatives and prepare an evidence-based recommendation for management.
 
-**Temporary status:** Broader logistics work beyond standard 3PL pricing is deferred until the next meeting.
+**Current status:** R6 rate-card collection and comparison are closed. Future logistics work is limited to the separate management direction to benchmark AGL against DDP options while retaining AWD, when relevant pricing is available.
 
 ### 4. Improve listing quality and promotional execution
 
@@ -124,7 +124,7 @@ These remain part of the broader operations scope, but are not active improvemen
 
 ## Deferred Follow-Ups
 
-The following items remain recorded but are **not active priorities until the next meeting**, unless management changes the sequence.
+The following items remain recorded as deferred or awaiting reprioritization. They are not active execution tasks unless the current task tracker or management direction changes.
 
 ### 1. R6 — Evaluate Forest Leopard as a China-based logistics provider
 
