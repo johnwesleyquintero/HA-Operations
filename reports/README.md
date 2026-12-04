@@ -2,7 +2,7 @@
 
 > **Purpose:** One lightweight landing page for current operational priorities and a repeatable daily work log. Detailed case/project records and live Google Sheets remain the source of truth.
 
-**Weekly presentation workflow:** [Weekly Operations Report — Export & Archive Workflow](./weekly-operations-report-workflow.md) — Refresh SH-01, review and export the PDF and (when validated) structured JSON, email the PDF to the Wesley Ops inbox, and preserve the dated artifacts plus a concise Markdown record. See the [JSON export guide](./weekly-operations-report-json-export.md) for the Apps Script/sidebar design and validation requirements.
+**Weekly presentation workflow:** [Weekly Operations Report — Export & Archive Workflow](./weekly-operations-report-workflow.md) — Refresh and review SH-01, export the PDF and validated JSON snapshot, email the PDF for review, and archive both dated artifacts. The [Apps Script source, implementation notes, and JSON snapshots](./weekly-report/) are maintained in the `weekly-report/` directory.
 
 **Last reviewed:** October 30, 2026  
 **Owner:** Wesley Quintero
