@@ -68,7 +68,7 @@ Use this section as the fast-access index. Links are grouped by **operational fu
 | HA FF Outreach | [Open Spreadsheet](https://docs.google.com/spreadsheets/d/1WfpHY_IG1zeGD6EYDSyI3v7sPcmPTRse7Iw5wNQScog/edit?pli=1&gid=453379359#gid=453379359) — Freight forwarder outreach and responses. |
 | HA Shipment Logistics Comparison | [Open Workbook](https://docs.google.com/spreadsheets/d/1kHKgk26CfQT1QtTZmA09Qf7l5dMD5mijonewIB6E1Ug/edit?gid=100#gid=100) — Compare shipment costs and provider quotes. |
 | HA Shipment Logistics Comparison (Draft) | [Open Workbook](https://docs.google.com/spreadsheets/d/1XeTUyINgxk7ZdoYtzGH3FGNO6EitruOCCqwZN5NLrTg/edit?gid=1012792089#gid=1012792089) — Compare shipment costs and provider quotes. |
-| 3PL Rate Cards / FF Quote Folder | [Open Drive Folder](https://drive.google.com/drive/folders/13xRtiB6ekLcREmFozrHLKJUNL17gw6ky) — Received provider rate cards and quotations. |
+| 3PL Rate Cards / FF Quote Folder | [Open Drive Folder](https://drive.google.com/drive/folders/13xRtiB6ekLcREmFozrHLKJUNL17gw6ky) — Archived provider rate cards and quotations from the completed R6 comparison. |
 | Go-to RFQ Template — Shipment 1 Classic Food Mill | [Open RFQ Reference](knowledge-based/rfq-kb.md#rfq-template--shipment-1-classic-food-mill) — Reusable outreach template for email or WhatsApp. |
 | Suaid Global — RFQ Record | [Open RFQ Reference](knowledge-based/rfq-kb.md#suaid-global--rfq-record) — RFQ submission and provider response tracking. |
 | International Logistics Framework (OPS-00) | [Open Reference](knowledge-based/reference/international-logistics-framework.md) — End-to-end logistics framework. |
@@ -305,8 +305,8 @@ Central index for Hungry Artisan's standard operating procedures, logistics work
 | Project / Resource | Doc |
 |---|---|
 | Projects Index & Working Rules | [Open Projects README](projects/README.md) |
-| R6 - Logistics Optimization | [Project Brief](projects/R6-logistics-optimization/R6-logistics-optimization.md) |
-| R6 - Recovery Document | [Open Recovery Document](projects/R6-logistics-optimization/R6-recovery.md) |
+| R6 - Logistics Optimization (Closed Dec 4, 2026) | [Project Brief](projects/R6-logistics-optimization/R6-logistics-optimization.md) |
+| R6 - Recovery Document (Archived) | [Open Recovery Document](projects/R6-logistics-optimization/R6-recovery.md) |
 | Live Shipment Logistics Comparison | [Workbook Link](https://docs.google.com/spreadsheets/d/1kHKgk26CfQT1QtTZmA09Qf7l5dMD5mijonewIB6E1Ug/edit?gid=100#gid=100) |
 | RFQ Knowledge Base | [RFQ Reference](knowledge-based/rfq-kb.md) |
 | TikTok Shipment Label Workaround | [Project Record](projects/label-resizer/tiktok-shipment-label-workaround.md) · [Label Resizer Tool](https://github.com/johnwesleyquintero/amazon-label-resizer) |
@@ -333,7 +333,7 @@ Central index for Hungry Artisan's standard operating procedures, logistics work
 - **Inventory & fulfillment:** Monitor FBA/AWD and other channel inventory, replenishment, receiving/check-in discrepancies, stranded or unfulfillable stock, shipment status, and inventory records. Coordinate inbound shipments and fulfillment workflows across Amazon, Walmart WFS, and TikTok FBT as applicable.
 - **Listings, creative & conversion:** Maintain listing quality, images, A+ content, seasonal updates, pricing and promotions; track Manage Your Experiments (MYE) and listing-change plans, and coordinate timing so overlapping changes do not undermine measurement.
 - **Reporting & operational records:** Maintain the weekly operations report and trackers for account health, inventory, cases, creative/tests, promotions, and logistics. Keep case notes, SOPs, and project records current, and distinguish confirmed facts from estimates or pending decisions.
-- **Logistics optimization (Q4 Rock R6):** Build a comparable multi-forwarder quoting and total-cost framework for China-to-US/Canada/UK inbound flows; validate Amazon AWD/AGL fees and shipment data, identify cost gaps, request itemized alternatives, and develop a recommendation for Justin.
+- **Logistics optimization (R6, closed Dec 4 2026):** Seven providers' rate cards were collected, the comparison was prepared for Justin, and Justin retained AWD over the evaluated 3PL alternatives. Preserve the comparison as reference material; no further R6 3PL outreach is required. Separate future direction: benchmark AGL against DDP options while retaining AWD, when relevant pricing is available.
 - **Process improvement & documentation:** Maintain useful SOPs, shipment-label workflows, and lightweight operational tools where they remove a real bottleneck; prefer auditable, simple improvements over unnecessary infrastructure.
 
 **Reporting and decision ownership:** Justin is now the management point for priorities, weekly business reviews/L10, cross-team alignment, escalations, and approvals previously handled by Victoria. My responsibility is to execute the agreed operational scope, report progress and risks clearly, raise blockers early, and obtain Justin's direction when priorities conflict or a decision/approval is needed. Do not assume additional management responsibilities without alignment.
@@ -367,7 +367,7 @@ This repository is organized as a shared operational knowledge system. Each top-
 
 ### Source-of-truth and collaboration boundaries
 
-- **Curated priorities:** `todo/to-do.md` is the human-managed summary of high-level priorities and the canonical 3PL collection status. Wesley retains decision and priority authority.
+- **Curated priorities:** `todo/to-do.md` is the human-managed summary of current management direction, R6 closure, and high-level priorities. Use the latest HA Reporting Hub TODO export / live workbook for task-level status. Wesley retains decision and priority authority.
 - **Daily progress:** `wins/daily-progress.md` is the chronological record of meaningful daily work. Keep completed work, open progress, and next steps/blockers distinct; do not turn a document update into completion of the underlying project.
 - **Notable outcomes:** `wins/notable-wins.md` records meaningful completed outcomes with evidence and limitations.
 - **Independent audits:** `todo/` contains Grok's dated audit reports. Grok observes, verifies, documents, and recommends; an audit is not an approval or a change to priorities.
