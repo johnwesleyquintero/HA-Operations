@@ -4,7 +4,7 @@
 
 **Weekly presentation workflow:** [Weekly Operations Report — Export & Archive Workflow](./weekly-operations-report-workflow.md) — Refresh and review SH-01, export the PDF and validated JSON snapshot, email the PDF for review, and archive both dated artifacts. The [Apps Script source, implementation notes, and JSON snapshots](./weekly-report/) are maintained in the `weekly-report/` directory.
 
-**Last reviewed:** October 30, 2026  
+**Last reviewed:** December 5, 2026 (weekly-report documentation and links updated; operational priority rows not revalidated)  
 **Owner:** Wesley Quintero
 
 ## Current Priority Summary
