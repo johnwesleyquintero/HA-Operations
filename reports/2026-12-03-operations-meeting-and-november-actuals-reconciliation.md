@@ -430,3 +430,15 @@ AI output remains analytical assistance, not approval or execution authority. We
 ### Verification and execution boundary
 
 As of this repository entry, the lessons and recommendations are documented here. The live Google Sheets correction steps described above have **not** been completed or independently verified by this repository update. No historical November Actuals values, live formulas, forecast snapshots, or Actuals!D3 metadata were changed through this commit. The existing source-level reconciliation remains open; do not report the workbook as fully reconciled or DIR-004-compliant until the required checks are completed and evidenced.
+
+
+## Subsequent R6 Close-Out Clarification — 2026-12-05
+
+The December 4 meeting record above captures the management direction to retain AWD and compare future DDP offers against AGL. The later task export supplied by Wesley on December 5 adds the completed R6 outcome:
+
+- Seven providers' rate cards were collected and the comparison was prepared for Justin.
+- Justin reviewed the comparison and retained **AWD over the evaluated 3PL alternatives**.
+- Pending Matrix Fulfillment and PCLA follow-ups were closed; no further R6 rate-card collection or 3PL outreach is required from Wesley.
+- R6 is therefore **closed**, not awaiting quote normalization, a shortlist, or a first shipment.
+
+This does **not** mean a freight forwarder was selected. Retaining AWD is the US fulfillment-path decision; the separate future DDP-vs-AGL benchmark remains a comparison direction and does not authorize an active shipment reroute. The original meeting record above is preserved as the dated source; this addendum records the later project close-out.
