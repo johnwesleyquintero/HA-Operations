@@ -1,10 +1,12 @@
 # Reports — Priority Summary & Daily Tracker
 
-> **Purpose:** One lightweight landing page for current operational priorities and a repeatable daily work log. Detailed case/project records and live Google Sheets remain the source of truth.
+> **Purpose:** One lightweight landing page for current operational priorities and a repeatable daily work log. Detailed case/project records and live trackers remain the source of truth.
 
-**Weekly presentation workflow:** [Weekly Operations Report — Export & Archive Workflow](./weekly-operations-report-workflow.md) — Refresh and review SH-01, export the PDF and validated JSON snapshot, email the PDF for review, and archive both dated artifacts. The [Apps Script source, implementation notes, and JSON snapshots](./weekly-report/) are maintained in the `weekly-report/` directory.
+**Workbook architecture:** [HA Reporting Hub — Workbook Architecture & Change History](./workbook-operations-architecture.md) — documents the workbook's 14 logged changes, functional layers, governance conventions, and verified sidebar actions. The live [HA Reporting Hub](https://docs.google.com/spreadsheets/d/14RJd1ChEe8JbpyNPA4x30BNR7VysFLEpLHQUpjElOKs/edit?gid=926197460#gid=926197460) remains the source for its current tabs and Change Log.
 
-**Last reviewed:** December 5, 2026 (weekly-report documentation and links updated; operational priority rows not revalidated)  
+**Weekly presentation workflow:** [Weekly Operations Report — Export & Archive Workflow](./weekly-operations-report-workflow.md) — refresh and review SH-01, export the PDF and validated JSON snapshot, email the PDF for review, and archive both dated artifacts. The [Apps Script source, implementation notes, and JSON snapshots](./weekly-report/) are maintained in the `weekly-report/` directory.
+
+**Last reviewed:** December 5, 2026 (workbook architecture and weekly-report implementation documentation updated; live sidebar actions manually tested by Wesley; operational priority rows below not revalidated)  
 **Owner:** Wesley Quintero
 
 ## Current Priority Summary
