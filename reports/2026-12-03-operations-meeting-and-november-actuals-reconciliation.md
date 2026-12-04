@@ -245,3 +245,90 @@ The earlier product-level correction set totals **6,995** across the four then-v
 
 **Current documentation status:** Methodology and reported staging summary recorded on 2026-12-04; source-level reconciliation remains open. The live workbook has not been edited or independently verified by this repository update.
 
+
+
+## Addendum — Gemini Workbook Formula and November Actuals Audit (2026-12-04)
+
+**Source:** Detailed workbook audit findings supplied by Wesley from Gemini. These are recorded as audit findings, not independently re-performed in this repository session. The underlying Google Sheets workbook and formulas were not directly inspected here.
+
+### 1. Forecast-versus-Actual comparison is circular after month close
+
+The audit reports:
+- `Actuals` rows 33–48 pull Forecast values from the Demand tab using `SUMIFS`.
+- Per the Demand tab Change Log dated November 24, 2026, Demand overwrites Forecast with Actuals after month close using `ROUND(Actuals / Days_in_Month, 0)`.
+- Advancing `Actuals!B3` to `2026-11-01` therefore causes the original forecast to be replaced by a rounded daily-rate echo of actuals. The resulting Forecast-versus-Actual variance is not an independent forecast-accuracy measure.
+
+Reported November examples:
+| Product | Actual units | Rounded daily rate | Reconstructed monthly units | Displayed variance |
+|---|---:|---:|---:|---:|
+| Classic FM | 4,279 | 143 | 4,290 | -11 |
+| Premium FM | 1,240 | 41 | 1,230 | +10 |
+| Canning Kit | 601 | 20 | 600 | +1 |
+| Compact FM | 13 | 0 | 0 | +13 |
+
+The small variances are consistent with daily-rate rounding; they do not demonstrate forecast accuracy. The Compact example is especially clear: 13 actual units round to a daily rate of zero.
+
+**Recommended control for future periods:** Freeze or snapshot the original Demand forecast before advancing `Actuals!B3` / closing the month, or point the comparison rows to a locked pre-close forecast snapshot. Preserve the original forecast as the independent comparison baseline. This is a recommendation, not a change made to the workbook.
+
+### 2. November 2026 source ownership and stale metadata
+
+The audit reports:
+- `Actuals!D3` still reads: “Titan Tools monthly pull, Oct 17 2026 · Nox”.
+- That label refers to the earlier Titan/Nox population of January 2024 through September 2026; it does not identify the November 2026 update.
+- Wesley staged November 1–30 marketplace exports on December 3 in Monthly Sales Report Staging, rows 44–104 (TC-001).
+- Wesley copied staged range `AL5:AL28` into the Actuals tab on December 4 (TC-002), following DIR-004.
+- The Titan JSON file is not present in the Sheets workbook, so its schema could not be verified in the audit.
+
+**Finding:** The D3 metadata is stale for November 2026. Do not attribute the November pull to Nox or Titan. Suggested future metadata format: “Monthly Sales Report Staging · Dec 4 2026 · Wesley”. Update the live metadata only after confirming the live sheet and intended wording.
+
+### 3. Correct distinction between inventory Paste tabs and monthly Actuals sources
+
+The audit corrects the earlier source description. The HA Inventory Plan Paste tabs are weekly Monday inventory snapshots used for Stock Health; they are not the November monthly sales source feeding Actuals.
+
+| Paste tab | Report / purpose |
+|---|---|
+| Paste Amazon | Restock Inventory Report; inventory and rolling Units Sold Last 30 Days |
+| Paste Walmart | WFS Inventory Report; inventory and daily units sold |
+| Paste TikTok | Sales by SKU Last 30 Days; rolling data |
+
+Reported sources that actually fed November 2026 staging (rows 44–104):
+| Marketplace | November source |
+|---|---|
+| Amazon US and CA | Business Reports → Detail Page Sales & Traffic by Parent ASIN, scoped Nov 1–30, 2026 |
+| Amazon UK | Blank; “No Access to UK business Report Yet” |
+| Walmart US | Item / Sales Performance Report, Nov 1–30, including GMV, Units Sold, Orders, Cancelled Units, and Refund sales |
+| TikTok Shop | SKU Sales Export filtered Nov 1–30, not rolling |
+| Shopify | Sales by Product Report, Nov 1–30 |
+
+The earlier statement that the inventory Paste tabs supplied monthly Actuals was incorrect and is superseded by this audit finding. Keep inventory snapshots and closed-month sales actuals as separate data workflows.
+
+### 4. DIR-004 compliance assessment — marketplace metric limitations
+
+DIR-004 requires actual 30-day unit sales net of deductions plus B2B sales, rather than order sales. The audit's assessment of the November metrics is:
+
+| Marketplace | November metric used | Audit assessment | Reason |
+|---|---|---|---|
+| Amazon US | Units Ordered + Units Ordered – B2B (as described in supplied audit) | **Does not meet DIR-004** | Business Report ordered units include orders that may later cancel or refund; not settlement-net shipped units |
+| Amazon CA | Same Business Report approach | **Does not meet DIR-004** | Same cancellation/refund exposure |
+| TikTok Shop | Items sold | **Unverified / does not establish net units** | Audit found Items Sold equalled SKU orders on every checked row (44/44, 100/100, 49/49, 13/13); export has no refund/cancel deduction column |
+| Walmart US | Units Sold | **Partial** | Excludes cancelled units, but the audit found refund sales are not deducted from the unit count |
+| Shopify | Net items sold, filtered to Gross sales > 0 | **Passes per audit** | Net items sold accounts for reversals; excludes $0 gross-sales items such as free recipe books |
+
+This assessment supersedes the earlier assumption that Amazon Business Report units or Walmart Units Sold necessarily satisfy the net-of-deductions requirement. Marketplace metric labels alone are not proof of settlement-net units.
+
+**Reported November marketplace totals remain historical staging figures, not DIR-004-compliant net actuals:** Amazon US 6,163; Amazon CA 292; Walmart US 405; TikTok 206; Shopify 207; Amazon UK skipped. Reported staging total: 7,273. The earlier product-level correction figures (6,995 across the then-verified marketplaces) remain preserved as historical calculations; neither total is silently reclassified as the final compliant result by this addendum.
+
+### 5. Recommendations — future-month controls; no retroactive changes
+
+The audit recommends the following prospective controls:
+
+1. **Payout / settlement tie-out:** For future months, add a reconciliation row comparing Business Report Units Ordered + B2B with settlement/payout net units (shipped less refunded) before finalizing Actuals. Define and retain the exact source fields and treatment of cancellations, refunds, reversals, and B2B.
+2. **Independent forecast baseline:** Freeze or snapshot the original Demand forecast before updating Actuals / closing a month. Compare actuals against that locked forecast rather than the post-close rounded backfill.
+3. **Monthly source metadata:** Update `Actuals!D3` each month to identify the actual staging source, pull date, and responsible owner. Example: “Monthly Sales Report Staging · Dec 4 2026 · Wesley”.
+
+These are future-process recommendations. The audit explicitly does not call for changing historical November values now. Preserve November as staged, label its metric limitations accurately, and apply stronger controls prospectively unless management directs a formal restatement.
+
+### 6. Provenance and verification boundary
+
+The findings above are attributed to Gemini's workbook audit as relayed by Wesley on December 4, 2026. This repository update records the findings and corrects earlier documentation; it does not independently execute the formula audit, inspect the live sheet, change `Actuals!D3`, snapshot Demand, or alter historical Actuals.
+
