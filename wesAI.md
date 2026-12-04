@@ -56,14 +56,19 @@ The repository is an important context layer, not a substitute for live systems.
 
 The updated task export and live HA Reporting Hub are the current task-status references. The dated JSON report is a historical weekly snapshot, not a live tracker. Older Nov 21/27 R6 counts and provider follow-up lists are historical only; do not repeat the old 5 received / 3 awaiting count.
 
-## Other material open context in the latest progress record
+## Other material open context — as of 2026-12-05
 
-As recorded in `wins/daily-progress.md` through 2026-11-26; recheck live sources before acting:
+Use the latest task export and live operational records before acting. Current task status:
+- **TC-031 — Monitor ongoing shipments:** In Progress; update status across relevant files for existing POs and replenishment.
+- **TC-024 — Main-image CTR impact / brand-positioning text:** Not Started and explicitly deferred pending meeting/reprioritization.
+- The other 33 task records are marked Completed in the Dec 5 export.
 
-- **TikTok Shop product-page access:** Seller Center listing management is accessible, but normal customer-facing product-page access remains unavailable. TikTok Support had not provided a fix; VPN use was recorded as a workaround for checks. Root cause is unconfirmed. Related Asana task: [1220386630404155](https://app.asana.com/1/1211857003594679/project/1213836032340905/task/1220386630404155).
-- **Compact Food Mill replenishment:** A 1,000-unit / 125-case AWD-to-FBA replenishment was created and split by Amazon into 10 shipments. Last recorded state was Executing/Processing; delivery and FC receipt were not confirmed in that update.
-- **CRAI Customer Insights:** The Asana task and report documentation were closed out on 2026-11-26. The historical action plan and case timeline are documented under `issues/customer-insights-report/`; do not imply a new Amazon resolution occurred on Nov 26.
-- **R6 logistics optimization:** Broader route modeling and related work remain behind the temporary standard 3PL pricing focus unless management reprioritizes them.
+Other operating context:
+- **December 3–4 management direction:** Stop TikTok replenishment and sell through existing inventory; plan TikTok discontinuation in 2027. Stop Walmart Premium Food Mill replenishment and sell through remaining stock. Retain AWD.
+- **Future logistics comparison:** Benchmark AGL against DDP options from Rivera, Tactical, Leopard, and NTMK when relevant pricing is available. This is separate from completed R6 and does not authorize a shipment reroute.
+- **November Actuals reconciliation:** The repository records unresolved metric/source-methodology issues and a need to verify live workbook corrections before Demand relies on the figures. See the dated reconciliation report; do not claim live correction without evidence.
+- **TikTok PDP technical escalation:** Case Register Row 19, ticket 202612021112500166, is assigned to Juls and remains Work In Progress in the supplied register. Wesley should not take ownership back without direction.
+- **Shipment monitoring:** TC-031 remains open. Use the HA Shipping Tracker and live marketplace/carrier records to confirm current shipment states; do not rely on old ETA snapshots.
 
 These are dated context notes, not guaranteed live states.
 
@@ -83,7 +88,7 @@ Keep updates concise, dated, linked to evidence, and honest about what changed. 
 - Use this file only as fallback orientation when HA context is relevant and not already present.
 - Do not inject the entire file into every prompt by default. Retrieve the relevant section or linked document when needed.
 - Before answering a current-status question, inspect the relevant live tracker, Asana task, marketplace portal, source email, or project file.
-- Start with `todo/to-do.md` for current priorities and canonical 3PL status; then check newer daily progress and supporting evidence for changes or discrepancies.
+- Start with `todo/to-do.md` for current direction and the R6 closure; use the latest HA Reporting Hub TODO export / live workbook for task-level status, then check newer daily progress and supporting evidence for changes or discrepancies.
 - Use `wins/daily-progress.md` for dated activity, not as a replacement for live system status.
 - Use the relevant project folder for detailed R6, listing, inventory, shipment, or case context.
 - If a source is inaccessible or a status cannot be verified, state that limitation.
