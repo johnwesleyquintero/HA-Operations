@@ -3,7 +3,7 @@ document: wesAI.md
 purpose: Lightweight fallback context for WesAI
 source_of_truth: HA-Operations
 maintained_by: Wesley
-last_reviewed: 2026-11-27
+last_reviewed: 2026-12-05
 confidentiality: Internal operational context
 ---
 
@@ -43,17 +43,18 @@ Use the source that owns the specific information:
 
 The repository is an important context layer, not a substitute for live systems. For high-impact status claims, cite the source and its as-of date.
 
-## Current focus snapshot — 2026-11-27
+## Current focus snapshot — 2026-12-05
 
-**Temporary priority:** Standard 3PL pricing and comparison is the sole active improvement priority until the next management meeting, unless an urgent operational issue arises or Justin explicitly reprioritizes the work.
+**R6 status: CLOSED (2026-12-04).** Seven providers' rate cards were collected, Wesley prepared the comparison for Justin, and Justin reviewed it and retained Amazon AWD over the evaluated 3PL alternatives. Matrix Fulfillment and PCLA follow-ups were closed. No further R6 rate-card collection or 3PL outreach is required from Wesley.
 
-The canonical status in [`todo/to-do.md`](todo/to-do.md) records:
-- 3PL collection closed at **5 rate cards received**.
-- **3 providers followed up / awaiting response:** Suaid Global, Lansil Global, and Matrix Fulfillment.
-- Next step: normalize the received rate cards into a comparable table, identify missing or unclear fees, then prepare an evidence-based front-runner and backup recommendation.
-- A rate card is not automatically a formal quote or a shortlisted provider. Do not re-request Flexport's already received rate card.
+**Separate future logistics direction:** Retain AWD while benchmarking AGL against DDP offers from Rivera, Tactical, Leopard, and NTMK when relevant pricing is available. This is not a reopened R6 project, a provider selection, or approval to reroute an active shipment.
 
-**Important freshness caveat:** The canonical count above is dated 2026-11-21. The 2026-11-26 daily progress record describes later provider documents and clarification activity, including a Suaid quote/rate-card discrepancy against the canonical count. Reconcile the latest tracker, provider documents, and correspondence before repeating counts or changing canonical status. Do not resolve the discrepancy from an AI summary alone.
+**Latest task export supplied by Wesley (2026-12-05):** 35 tasks total — 33 Completed, 1 In Progress, 1 Not Started.
+- **TC-031 — Monitor ongoing shipments:** In Progress. Update shipment status across relevant files for existing POs and replenishment.
+- **TC-024 — Main-image CTR / brand-positioning text:** Not Started; explicitly deferred pending meeting/reprioritization.
+- All other task records in the supplied export are marked Completed.
+
+The updated task export and live HA Reporting Hub are the current task-status references. The dated JSON report is a historical weekly snapshot, not a live tracker. Older Nov 21/27 R6 counts and provider follow-up lists are historical only; do not repeat the old 5 received / 3 awaiting count.
 
 ## Other material open context in the latest progress record
 
