@@ -16,6 +16,10 @@
 
 **Status evidence:** Updated HA Reporting Hub TODO export supplied by Wesley on December 5, 2026, and the December 4 management direction recorded in todo/to-do.md. Provider rate-card count is recorded as seven at provider level; individual PDFs/quotes in the historical tracker may represent multiple documents per provider.
 
+## Historical Project Framing and Analysis (Preserved — Not Current Tasks)
+
+The original problem statement, initial assumptions, Nov 27 review, price-mapping stages, unchecked action lists, milestones, and routing scenarios below preserve the project's development. They are not current instructions or evidence that those older deliverables remain open. The final R6 outcome is stated above; use the separate future DDP-vs-AGL direction only when management requests that comparison.
+
 **WHY THIS ROCK EXISTS**  
 Hungry Artisan ships all inventory from China to the US, CA, and UK through a single freight forwarder — AGL (Amazon Global Logistics). No competitive quoting process exists. Every shipment is booked at AGL's rate with no market comparison, no visibility into alternatives, and no documented cost analysis.
 
