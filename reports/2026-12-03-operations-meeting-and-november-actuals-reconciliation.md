@@ -332,3 +332,101 @@ These are future-process recommendations. The audit explicitly does not call for
 
 The findings above are attributed to Gemini's workbook audit as relayed by Wesley on December 4, 2026. This repository update records the findings and corrects earlier documentation; it does not independently execute the formula audit, inspect the live sheet, change `Actuals!D3`, snapshot Demand, or alter historical Actuals.
 
+
+## Addendum — Lessons Learned: AI Collaboration and November Actuals Audit (2026-12-04)
+
+**Purpose:** Preserve operational lessons from the November Actuals review and the multi-model audit process. This is a dated record of findings, working practices, and proposed controls—not a performance assessment, management approval, or claim that the live workbook has been corrected.
+
+### 1. Independent verification is more useful than model agreement
+
+The review used different tools for different parts of the work. The roles below describe the process as reported by Wesley; they are not independent evaluations of each system:
+
+- **Gemini:** Inspected the Google Sheets workbook and reportedly identified the post-close forecast backfill behavior, stale Actuals!D3 metadata, and differences between the source reports and the stated Actuals requirement.
+- **Meta AI:** Challenged the interpretation of source metrics, particularly the distinction between orders and net units, and highlighted the need to compare the stated management requirement with the fields actually used.
+- **ChatGPT:** Helped connect the findings, separate reported evidence from assumptions and unresolved items, and maintain the dated operational record in HA-Operations.
+- **Wesley:** Supplied business context, staged the November 1–30 reports, and reported copying AL5:AL28 into the Actuals tab on December 4 under the then-understood DIR-004 workflow.
+
+The reusable lesson is procedural: have independent reviewers test the same underlying evidence, ask what would disprove the current interpretation, and preserve disagreements until the source data resolves them. Multiple systems reaching the same conclusion is not a substitute for checking the workbook, source exports, and field definitions.
+
+### 2. Orders, shipped units, and net units are different measures
+
+DIR-004 specifies actual unit sales net of deductions, plus B2B sales—not order counts. For operational reconciliation, the intended concept is shipped units less cancellations and refunded units, with B2B shipped units included where they are not already included in the base shipped-unit field.
+
+Do not apply that expression blindly across marketplaces. Confirm each report's field definitions, whether B2B is already included, and how cancellations, refunds, returns, and reversals are represented before calculating a comparable net-unit figure.
+
+The Gemini audit findings relayed by Wesley classify the November 2026 source metrics as follows:
+
+| Marketplace | Metric used / observed in the audit | DIR-004 assessment |
+|---|---|---|
+| Amazon US | Units Ordered plus Units Ordered - B2B; order-based fields do not establish shipped units net of later cancellations/refunds. | Does not meet the net-unit requirement as evidenced |
+| Amazon CA | Same order-based field approach as Amazon US. | Does not meet the net-unit requirement as evidenced |
+| TikTok Shop | Items Sold matched SKU order counts in all rows checked; the export did not provide a demonstrated cancellation/refund deduction. | Net treatment not established |
+| Walmart US | Units Sold reportedly excludes cancellations, but refund units are not deducted in the reviewed measure. | Partial; refund treatment remains unresolved |
+| Shopify | Net items sold reflects reversals/returns in the reviewed report; free items with $0 gross were excluded. | Passes the reviewed net-item test, subject to the report's stated scope |
+
+**Control:** For future months, add a payout/settlement tie-out before finalizing Actuals. Retain the exact report fields and calculations, and reconcile shipped, cancelled, refunded/returned, reversed, and B2B units without double counting. Settlement data should be used as a cross-check with documented definitions; do not assume a payout quantity is automatically equivalent to marketplace unit sales.
+
+**Historical treatment:** Do not silently rewrite November values. The previously recorded product-level corrections and the later 7,273-unit staging aggregate remain distinct records with an unresolved source-level reconciliation. Preserve both until source exports and workbook calculations are checked. The repository update does not make November compliant by relabeling the figures.
+
+### 3. Forecast-versus-Actual variance was not an independent accuracy measure
+
+Gemini's audit, as relayed by Wesley, reports that Actuals rows 33–48 pull Forecast values from Demand using SUMIFS, while the Demand Change Log dated November 24, 2026 records a post-close overwrite of Forecast using ROUND(Actuals / Days_in_Month, 0).
+
+The November examples show the consequence:
+
+| Product | Actual units used in example | Rounded daily rate | Reconstructed monthly units | Displayed variance |
+|---|---:|---:|---:|---:|
+| Classic Food Mill | 4,279 | 143 | 4,290 | -11 |
+| Premium Food Mill | 1,240 | 41 | 1,230 | +10 |
+| Canning Kit | 601 | 20 | 600 | +1 |
+
+These small differences are consistent with rounding the actual daily rate back into a monthly number. They should not be presented as evidence of forecast accuracy because the comparison is no longer against an independent pre-close forecast.
+
+**Prospective control:** Freeze or snapshot the original Demand forecast before advancing the Actuals month flag or running the post-close backfill. Preserve the dated forecast baseline so forecast-versus-actual analysis remains meaningful.
+
+### 4. Source metadata must describe the current update
+
+The audit reports that Actuals!D3 still displayed "Titan Tools monthly pull, Oct 17 2026 · Nox", while the November staging work was reported as performed by Wesley: staging on December 3 (TC-001) and updating the Actuals tab on December 4 (TC-002).
+
+A stale source/owner label can mislead a later reviewer about provenance. Update the metadata during each monthly cycle to reflect the actual source, pull date, and responsible owner. Example format: "Monthly Sales Report Staging · Dec 4 2026 · Wesley".
+
+The example is a proposed label, not confirmation that the live cell has been changed.
+
+### 5. Present findings as a neutral recommendation roadmap
+
+When a source metric or workbook design does not satisfy the stated requirement, communicate the evidence and the next control—not blame or personal criticism. Record the requirement, the observed field/formula, the gap, the risk to interpretation, and a practical recommendation.
+
+For this review, the proposed roadmap is:
+1. Add a documented payout/settlement tie-out for future monthly Actuals.
+2. Freeze the pre-close Demand forecast before Actuals backfill.
+3. Refresh source/date/owner metadata each month.
+4. Preserve November's historical record and its limitations pending source-level reconciliation.
+5. Escalate only decisions or access needs that require management input; routine validation and documentation remain operational work where already within Wesley's scope.
+
+These are recommendations, not evidence of Justin's approval or authorization for additional work. Avoid characterizing differing meeting notes, instructions, or source fields as a personal contradiction unless the exact statements and context have been checked. Describe the observable mismatch and ask for clarification when a decision is genuinely ambiguous.
+
+### 6. Fatigue is a reason to pause verification, not lower the standard
+
+Wesley reported being mentally fatigued during the review, stepping away to rest, and then returning to identify a metric-definition gap. This is recorded as a personal work-process observation, not a medical assessment or a claim that rest alone validated the findings.
+
+Operational lesson: when attention is degraded, pause consequential spreadsheet edits and conclusions. Resume with the source exports and formulas available, then verify the result. A delayed, evidence-based check is preferable to forcing a decision while too tired to assess it reliably.
+
+### 7. Use prior context to improve relevance, not inflate conclusions
+
+Prior experience shared by Wesley—including music, Amazon operations, and earlier daily sales tracking in SpeedTalk—can help an assistant select useful explanations and examples. It should not be used to exaggerate competence, assign grandiose labels, or replace evidence.
+
+Appropriate tailoring connects a relevant prior workflow to the current problem (for example, explaining why order counts differ from net units and how to reconcile them). Claims about current performance still require current evidence.
+
+### 8. Keep the division of labor explicit
+
+For this review, the working division was:
+
+- **Gemini:** Spreadsheet/formula and source-field inspection, as reported by Wesley.
+- **Meta AI and ChatGPT:** Challenge interpretations, identify gaps, and help express findings and controls.
+- **Wesley:** Business context, report staging, operational judgment, and decisions within his scope.
+
+AI output remains analytical assistance, not approval or execution authority. Wesley remains accountable for checking recommendations against source evidence and management direction; no model's confidence should override a verified source or an explicit company decision.
+
+### Verification and execution boundary
+
+As of this repository entry, the lessons and recommendations are documented here. The live Google Sheets correction steps described above have **not** been completed or independently verified by this repository update. No historical November Actuals values, live formulas, forecast snapshots, or Actuals!D3 metadata were changed through this commit. The existing source-level reconciliation remains open; do not report the workbook as fully reconciled or DIR-004-compliant until the required checks are completed and evidenced.
