@@ -2,6 +2,8 @@
 
 > **Purpose:** One lightweight landing page for current operational priorities and a repeatable daily work log. Detailed case/project records and live Google Sheets remain the source of truth.
 
+**Weekly presentation workflow:** [Weekly Operations Report — Export & Archive Workflow](./weekly-operations-report-workflow.md) — Refresh SH-01, review and export the PDF, email it to the Wesley Ops inbox, and preserve the dated PDF plus a concise Markdown record in this folder.
+
 **Last reviewed:** October 30, 2026  
 **Owner:** Wesley Quintero
 
