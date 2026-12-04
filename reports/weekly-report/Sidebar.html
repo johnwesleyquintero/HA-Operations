@@ -1,0 +1,154 @@
+<style>
+  * {
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+  }
+  body {
+    padding: 12px;
+    margin: 0;
+    background-color: #f8f9fa;
+  }
+  .card {
+    background: white;
+    border-radius: 8px;
+    padding: 14px;
+    margin-bottom: 12px;
+    box-shadow: 0 1px 3px rgba(0, 0, 0, 0.1);
+  }
+  h3 {
+    margin: 0 0 6px 0;
+    font-size: 15px;
+    color: #202124;
+  }
+  p {
+    margin: 0 0 12px 0;
+    font-size: 12px;
+    color: #5f6368;
+    line-height: 1.4;
+  }
+  button {
+    width: 100%;
+    background: #1a73e8;
+    color: white;
+    border: none;
+    padding: 8px 12px;
+    border-radius: 4px;
+    font-weight: bold;
+    cursor: pointer;
+  }
+  button:hover {
+    background: #1557b0;
+  }
+  button:disabled {
+    background: #ccc;
+    cursor: not-allowed;
+  }
+  .status {
+    margin-top: 8px;
+    font-size: 11px;
+    line-height: 1.3;
+  }
+  .status.error {
+    color: #d93025;
+  }
+  .status.success {
+    color: #188038;
+  }
+</style>
+
+<div class="card">
+  <h3>1. Download Weekly Report (PDF)</h3>
+  <p>Exports the Weekly Operations Report tab as a landscape, fit-to-width PDF.</p>
+  <button id="btnPdf" onclick="downloadPdf()">Download PDF</button>
+  <div id="pdfStatus" class="status"></div>
+</div>
+
+<div class="card">
+  <h3>2. Cache / Backup Feed</h3>
+  <p>Saves static values of Feed into Feed Backup. Skips automatically if any import has an error.</p>
+  <button id="btnBackup" onclick="backupFeed()">Backup Feed Now</button>
+  <div id="backupStatus" class="status"></div>
+</div>
+
+<div class="card">
+  <h3>3. Download JSON (GitHub)</h3>
+  <p>Exports the full Weekly Operations Report as a structured .json file for your repo.</p>
+  <button id="btnJson" onclick="downloadJson()">Download JSON</button>
+  <div id="jsonStatus" class="status"></div>
+</div>
+
+<script>
+  function downloadPdf() {
+    const btn = document.getElementById('btnPdf');
+    const status = document.getElementById('pdfStatus');
+    btn.disabled = true;
+    status.className = 'status';
+    status.innerText = 'Generating link...';
+
+    google.script.run
+      .withSuccessHandler(url => {
+        btn.disabled = false;
+        status.className = 'status success';
+        status.innerText = 'Opening download...';
+        window.open(url, '_blank');
+      })
+      .withFailureHandler(err => {
+        btn.disabled = false;
+        status.className = 'status error';
+        status.innerText = err.message || err;
+      })
+      .getWeeklyReportPdfUrl();
+  }
+
+  function backupFeed() {
+    const btn = document.getElementById('btnBackup');
+    const status = document.getElementById('backupStatus');
+    btn.disabled = true;
+    status.className = 'status';
+    status.innerText = 'Checking imports and backing up...';
+
+    google.script.run
+      .withSuccessHandler(res => {
+        btn.disabled = false;
+        status.className = 'status ' + (res.ok ? 'success' : 'error');
+        status.innerText = res.message;
+      })
+      .withFailureHandler(err => {
+        btn.disabled = false;
+        status.className = 'status error';
+        status.innerText = err.message || err;
+      })
+      .backupFeedTab();
+  }
+
+  function downloadJson() {
+    const btn = document.getElementById('btnJson');
+    const status = document.getElementById('jsonStatus');
+    btn.disabled = true;
+    status.className = 'status';
+    status.innerText = 'Generating JSON export...';
+
+    google.script.run
+      .withSuccessHandler(res => {
+        btn.disabled = false;
+        status.className = 'status success';
+        status.innerText = 'Downloading ' + res.filename + '...';
+
+        const blob = new Blob([res.json], { type: 'application/json' });
+        const url = URL.createObjectURL(blob);
+        const a = document.createElement('a');
+        a.href = url;
+        a.download = res.filename;
+        document.body.appendChild(a);
+        a.click();
+        document.body.removeChild(a);
+        setTimeout(() => URL.revokeObjectURL(url), 1000);
+      })
+      .withFailureHandler(err => {
+        btn.disabled = false;
+        status.className = 'status error';
+        status.innerText = err.message || err;
+      })
+      .exportWeeklyReportJson();
+  }
+</script>
