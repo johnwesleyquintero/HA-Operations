@@ -96,3 +96,16 @@ No other material new progress verified in Gmail or Drive beyond documentation o
 ---
 
 **Handoff notes:** Objective was daily audit against canonical to-do.md. Verified: Dec 3–4 directions recorded; Actuals reconciliation open; MCD quantities confirmed but shipments unverified; Shipping Tracker at-port status; 3PL hold. Pending: live Actuals verification, MCD platform checks, AWD receipt confirmation. Sources linked above. No external commitments made. Context metric unavailable.
+
+
+## Subsequent Status Correction — 2026-12-05
+
+This audit is a snapshot of information reviewed on Dec 4. The later task export supplied by Wesley on Dec 5 supersedes its R6 / 3PL status:
+
+- Seven providers' rate cards were collected and the comparison was prepared for Justin.
+- Justin reviewed the comparison and retained AWD over the evaluated 3PL alternatives.
+- Matrix Fulfillment and PCLA follow-ups were closed. No further R6 3PL outreach or quote collection is required.
+- R6 is closed; the Dec 4 direction to benchmark AGL against DDP options while retaining AWD is separate future logistics work.
+- Latest task export: 35 tasks — 33 Completed, 1 In Progress (TC-031: monitor ongoing shipments), and 1 Not Started (TC-024: main-image CTR / brand-positioning text, deferred).
+
+The Nov 21/27 rate-card counts and this audit's 5 received / 3 awaiting references remain as dated historical observations only. They are not current instructions or status. See [current priorities](to-do.md), [R6 close-out](../projects/R6-logistics-optimization/R6-logistics-optimization.md), and [Dec 5 progress update](../wins/daily-progress.md).
