@@ -54,7 +54,7 @@ function getWeeklyReportPdfUrl() {
 
 /**
  * Caches static values from "Feed" into "Feed Backup".
- * Blocks backup if key IMPORTRANGE cells are in error or loading.
+ * Blocks backup if key IMPORTRANGE or section anchor cells are empty, in error, or loading.
  *
  * @returns {{ok: boolean, message: string}} Result status and message.
  * @throws {Error} If the "Feed" tab is missing.
@@ -66,26 +66,52 @@ function backupFeedTab() {
     throw new Error('Tab "Feed" not found.');
   }
 
-  // Guardrail: check actual IMPORTRANGE anchor cells before overwriting backup
-  const anchorValues = [
-    feed.getRange('A4').getDisplayValue().trim(),
-    feed.getRange('I4').getDisplayValue().trim(),
-    feed.getRange('Q4').getDisplayValue().trim(),
-    feed.getRange('X4').getDisplayValue().trim(),
-    feed.getRange('AR6').getDisplayValue().trim(),
-    feed.getRange('A91').getDisplayValue().trim()
+  // Guardrail: check key section anchor cells before overwriting backup
+  const anchors = [
+    { cell: 'A4', label: 'Inventory Plan' },
+    { cell: 'I4', label: 'Shipping Dashboard' },
+    { cell: 'Q4', label: 'Account & Channel Health' },
+    { cell: 'X4', label: 'A/B Tests' },
+    { cell: 'AR7', label: 'Listing Updates Impact' },
+    { cell: 'CL4', label: 'Promo & Pricing Tracker' },
+    { cell: 'DC8', label: 'Shipping Tracker POs' },
+    { cell: 'A91', label: 'Inventory Plan Detail' }
   ];
 
-  const badState = anchorValues.some(
-    v => !v || v.startsWith('#') || v.toLowerCase().startsWith('loading')
-  );
+  const badAnchors = anchors
+    .map(anchor => ({
+      cell: anchor.cell,
+      label: anchor.label,
+      value: feed.getRange(anchor.cell).getDisplayValue().trim()
+    }))
+    .filter(
+      item =>
+        !item.value ||
+        item.value.startsWith('#') ||
+        item.value.toLowerCase().startsWith('loading')
+    );
 
-  if (badState) {
-    console.warn('Feed backup skipped due to loading or error state in anchor cells.');
+  if (badAnchors.length > 0) {
+    const details = badAnchors
+      .map(item => item.cell + ' (' + item.label + ')')
+      .join(', ');
+    console.warn('Feed backup skipped due to invalid anchor cells: ' + details);
     return {
       ok: false,
       message:
-        'Backup skipped: one or more Feed imports are loading or showing an error (#REF!/#N/A). Your previous backup was preserved.'
+        'Backup skipped: anchor cell(s) ' +
+        details +
+        ' are empty, loading, or showing an error (#REF!/#N/A). Your previous backup was preserved.'
+    };
+  }
+
+  const dataRange = feed.getDataRange();
+  const values = dataRange.getValues();
+  if (values.length === 0 || values[0].length === 0) {
+    console.warn('Feed backup skipped: Feed tab returned no rows.');
+    return {
+      ok: false,
+      message: 'Backup skipped: "Feed" tab is empty. Your previous backup was preserved.'
     };
   }
 
@@ -96,11 +122,7 @@ function backupFeedTab() {
     backup.clearContents();
   }
 
-  const dataRange = feed.getDataRange();
-  const values = dataRange.getValues();
-  if (values.length > 0 && values[0].length > 0) {
-    backup.getRange(1, 1, values.length, values[0].length).setValues(values);
-  }
+  backup.getRange(1, 1, values.length, values[0].length).setValues(values);
 
   const timestamp = Utilities.formatDate(
     new Date(),
@@ -133,6 +155,13 @@ function exportWeeklyReportJson() {
   const timeZone = ss.getSpreadsheetTimeZone();
   const val = a1 => sheet.getRange(a1).getDisplayValue().trim();
 
+  // Detects placeholder rows like "No active tasks tagged for Priority Next Week"
+  const isPlaceholderRow = row => {
+    const first = (row[0] || '').trim();
+    const restEmpty = row.slice(1).every(cell => (cell || '').trim() === '');
+    return restEmpty && /^no\s+(active|open|pending)\b/i.test(first);
+  };
+
   // Helper: converts a table range (first row = headers) into an array of objects
   const readTable = a1Range => {
     const rows = sheet.getRange(a1Range).getDisplayValues();
@@ -140,7 +169,7 @@ function exportWeeklyReportJson() {
     const headers = rows[0].map(h => h.trim());
     return rows
       .slice(1)
-      .filter(r => r.some(cell => cell.trim() !== ''))
+      .filter(r => r.some(cell => cell.trim() !== '') && !isPlaceholderRow(r))
       .map(r => {
         const obj = {};
         headers.forEach((h, idx) => {
@@ -150,11 +179,11 @@ function exportWeeklyReportJson() {
       });
   };
 
-  // A/B Tests table (rows B43:J53 have no separate header row in the sheet)
+  // A/B Tests table (headers in B54:J54, data rows in B55:J63)
   const abRows = sheet
-    .getRange('B43:J53')
+    .getRange('B55:J63')
     .getDisplayValues()
-    .filter(r => r[0].trim() !== '')
+    .filter(r => r[0].trim() !== '' && !isPlaceholderRow(r))
     .map(r => ({
       experiment_name: r[0].trim(),
       status: r[1].trim(),
@@ -167,10 +196,10 @@ function exportWeeklyReportJson() {
       notes: r[8].trim()
     }));
 
-  // Inbound Pipeline Summary key-value pairs (I21:J25)
+  // Inbound Pipeline Summary key-value pairs (J21:K27)
   const pipelineSummary = {};
   sheet
-    .getRange('I21:J25')
+    .getRange('J21:K27')
     .getDisplayValues()
     .forEach(r => {
       const k = r[0].replace(':', '').trim();
@@ -185,14 +214,21 @@ function exportWeeklyReportJson() {
     timeZone
   );
 
+  // Read last Feed Backup timestamp from note if available
+  const feedBackupSheet = ss.getSheetByName('Feed Backup');
+  const feedBackupNote = feedBackupSheet ? feedBackupSheet.getRange('A1').getNote().trim() : '';
+  const feedBackupLastCached = feedBackupNote.replace(/^Last cached from Feed:\s*/i, '') || null;
+
   const payload = {
     metadata: {
-      title: val('B2'),
+      schema_version: '2.0',
+      title: val('B2') || 'Hungry Artisan | Weekly Operations Report',
       reporting_period: val('C3'),
       week_of: weekOf,
       prepared_by: val('I3'),
-      report_date: val('K3'),
-      exported_at: new Date().toISOString()
+      report_date: val('K3') || weekOf,
+      exported_at: new Date().toISOString(),
+      feed_backup_last_cached: feedBackupLastCached
     },
     kpis: {
       open_cases: val('B6'),
@@ -205,21 +241,24 @@ function exportWeeklyReportJson() {
       replenishment_and_po_actions: readTable('B11:K17'),
       stock_out_projection: val('C18'),
       po_checks: val('I18'),
-      inbound_arrivals: readTable('B20:H28'),
-      inbound_pipeline_summary: pipelineSummary
+      inbound_arrivals: readTable('B20:I28'),
+      inbound_pipeline_summary: pipelineSummary,
+      replenishment_log_mcd: readTable('B33:K40')
     },
-    account_and_channel_health: readTable('B33:I39'),
+    account_and_channel_health: readTable('B43:K49'),
     listing_updates_and_ab_tests: {
-      summary: val('B42'),
+      summary: val('B53'),
       experiments: abRows,
-      main_image_impact_note: val('B54'),
-      main_image_impact: readTable('B55:K61')
+      main_image_impact_note: val('B65'),
+      main_image_impact: readTable('B66:K70'),
+      promotional_alerts_note: val('B72'),
+      promotional_alerts: readTable('B73:K83')
     },
-    open_cases: readTable('B65:K70'),
-    pending_approvals: readTable('B72:I78'),
+    open_cases: readTable('B86:K90'),
+    pending_approvals: readTable('B93:I99'),
     priorities: {
-      this_week: readTable('B81:K91'),
-      next_week: readTable('B94:K104')
+      this_week: readTable('B102:K113'),
+      next_week: readTable('B115:K125')
     }
   };
 
