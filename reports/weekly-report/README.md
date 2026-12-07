@@ -41,4 +41,3 @@ Container-bound Apps Script project for **HA Case | Ops Tracker** (`Weekly Opera
 Store both exported artifacts from the same reviewed report state under `reports/weekly-operations/`:
 - `weekly-operations-report-YYYY-MM-DD.pdf`
 - `weekly-operations-report-YYYY-MM-DD.json`
-*/
