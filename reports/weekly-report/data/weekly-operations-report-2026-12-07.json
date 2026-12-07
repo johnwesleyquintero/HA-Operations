@@ -1,0 +1,469 @@
+{
+  "metadata": {
+    "schema_version": "2.0",
+    "title": "Hungry Artisan | Weekly Operations Report",
+    "reporting_period": "2026-12-07 to 2026-12-13",
+    "week_of": "2026-12-07",
+    "prepared_by": "Wesley",
+    "report_date": "2026-12-07",
+    "exported_at": "2026-12-07T15:33:51.683Z",
+    "feed_backup_last_cached": "2026-12-07 23:31:24"
+  },
+  "kpis": {
+    "open_cases": "1",
+    "overdue_stale_cases": "1",
+    "pending_approvals": "3",
+    "inventory_supply_status": "WARN: 1 item(s) to look at · 3 open POs (0 u at port)",
+    "account_listing_health": "0 suppressed · 0 cases · 4 A/B tests"
+  },
+  "inventory_and_supply": {
+    "replenishment_and_po_actions": [
+      {
+        "Action": "Send Stock",
+        "Country": "US",
+        "Product": "Canning Kit",
+        "From": "AWD",
+        "To": "TikTok",
+        "Units": "24",
+        "Cover / Value": "39 d",
+        "Due / PO By": "This Week",
+        "Pool Avail.": "0",
+        "Feasibility / Status": "⛔ DO NOT SEND · Shortfall (-24 u) · Below target"
+      },
+      {
+        "Action": "Place PO",
+        "Country": "US",
+        "Product": "Canning Kit",
+        "From": "Supplier",
+        "To": "AWD",
+        "Units": "3,224",
+        "Cover / Value": "$7,447",
+        "Due / PO By": "Dec 7, 2026",
+        "Pool Avail.": "0",
+        "Feasibility / Status": "Ship Jan 13 (30d prod.)"
+      }
+    ],
+    "stock_out_projection": "No stock-out in the next 50 months (to Dec 2028)",
+    "po_checks": "No PO flags",
+    "inbound_arrivals": [
+      {
+        "Product": "Classic Food Mill",
+        "Market": "AMZ USA",
+        "PI #": "FX261007",
+        "Units": "3,996",
+        "ETD": "Nov 11, 2026",
+        "ETA": "Nov 30, 2026",
+        "Status": "Check AWD receipt",
+        "AWD Status": "IN TRANSIT"
+      },
+      {
+        "Product": "Compact Food Mill",
+        "Market": "AMZ USA",
+        "PI #": "FX261007",
+        "Units": "2,784",
+        "ETD": "Nov 11, 2026",
+        "ETA": "Nov 30, 2026",
+        "Status": "Check AWD receipt",
+        "AWD Status": "IN TRANSIT"
+      },
+      {
+        "Product": "Premium Food Mill",
+        "Market": "AMZ USA",
+        "PI #": "FX261006",
+        "Units": "5,898",
+        "ETD": "Nov 11, 2026",
+        "ETA": "Nov 30, 2026",
+        "Status": "Check AWD receipt",
+        "AWD Status": "IN TRANSIT"
+      }
+    ],
+    "inbound_pipeline_summary": {
+      "At Port": "0 POs (0 units)",
+      "On Water / Ordered": "0 POs (0 units)",
+      "Arrived": "18 POs (73,555 units)",
+      "Needs Attention": "Classic Food Mill",
+      "Replenishment (30d)": "3 sends (1,192 u) · 0 no status",
+      "AWD In Transit": "3 POs (12,678 units)",
+      "AWD Receiving": "0 POs (0 units)"
+    },
+    "replenishment_log_mcd": [
+      {
+        "From": "AWD",
+        "To": "TikTok FBT",
+        "Shipment ID": "IBR5769150771324490246",
+        "Product": "18 Piece Canning Kit",
+        "Units": "144",
+        "ETD": "Oct 16, 2026",
+        "ETA": "Oct 26, 2026",
+        "Status": "Receiving",
+        "MCD Shipments": "AMC0015150",
+        "Issues / Notes": "2026-11-08 4:26:02"
+      },
+      {
+        "From": "AWD",
+        "To": "FBA US",
+        "Shipment ID": "repl-5243603c-0df9-419b-8723-c83252ebc4e3",
+        "Product": "Compact Food Mill",
+        "Units": "1,000",
+        "ETD": "Nov 26, 2026",
+        "ETA": "Dec 10, 2026",
+        "Status": "Shipped",
+        "MCD Shipments": "",
+        "Issues / Notes": "Success: Delivered | Split by Amazon into 10: FBA19YPH7Z8C (104), FBA19YPJC0L6 (216), FBA19YPG6SP5 (32), FBA19YPKBY4P (160), FBA19YPH1M2G (48), FBA19YPLHXZN (24), FBA19YPGFBD2 (40), FBA19YPJ09T1 (112), FBA19YPJVNCL (240), FBA19YPH05ZC (24) = 1,000 total"
+      },
+      {
+        "From": "AWD",
+        "To": "TikTok FBT",
+        "Shipment ID": "IBR5770126130998710790",
+        "Product": "Compact Food Mill",
+        "Units": "96",
+        "ETD": "Dec 4, 2026",
+        "ETA": "Dec 7, 2026",
+        "Status": "Labels ready",
+        "MCD Shipments": "AMC0017060",
+        "Issues / Notes": "Executing"
+      },
+      {
+        "From": "AWD",
+        "To": "Walmart WFS",
+        "Shipment ID": "5526515WFB",
+        "Product": "Premium Food Mill",
+        "Units": "96",
+        "ETD": "Dec 4, 2026",
+        "ETA": "Dec 11, 2026",
+        "Status": "Labels ready",
+        "MCD Shipments": "",
+        "Issues / Notes": "Executing"
+      }
+    ]
+  },
+  "account_and_channel_health": [
+    {
+      "Platform": "🇺🇸 Amazon US",
+      "Health / Rating": "992",
+      "Prior Week": "980",
+      "Change": "12",
+      "Suppressed / Listing": "0",
+      "Open Cases / Viol.": "0",
+      "Status": "🟢",
+      "Unique Metric (Prior → Current)": "Buy Box %: 96% → 97%",
+      "Notes / Flags": "No issues"
+    },
+    {
+      "Platform": "🇨🇦 Amazon CA",
+      "Health / Rating": "252",
+      "Prior Week": "252",
+      "Change": "0",
+      "Suppressed / Listing": "0",
+      "Open Cases / Viol.": "0",
+      "Status": "🟢",
+      "Unique Metric (Prior → Current)": "—",
+      "Notes / Flags": "No issues"
+    },
+    {
+      "Platform": "🇬🇧 Amazon UK",
+      "Health / Rating": "216",
+      "Prior Week": "216",
+      "Change": "0",
+      "Suppressed / Listing": "0",
+      "Open Cases / Viol.": "0",
+      "Status": "🟢",
+      "Unique Metric (Prior → Current)": "—",
+      "Notes / Flags": "Monitoring Full Access"
+    },
+    {
+      "Platform": "🛒 Walmart",
+      "Health / Rating": "4.57",
+      "Prior Week": "4.62",
+      "Change": "-0.05",
+      "Suppressed / Listing": "0",
+      "Open Cases / Viol.": "0",
+      "Status": "🟢",
+      "Unique Metric (Prior → Current)": "Listing Score: 95% → 97%",
+      "Notes / Flags": "No new Issues"
+    },
+    {
+      "Platform": "🎵 TikTok Shop",
+      "Health / Rating": "201",
+      "Prior Week": "201",
+      "Change": "0",
+      "Suppressed / Listing": "0",
+      "Open Cases / Viol.": "0",
+      "Status": "🟢",
+      "Unique Metric (Prior → Current)": "—",
+      "Notes / Flags": "MP to be closed; Cased not needed."
+    },
+    {
+      "Platform": "🛍️ Shopify",
+      "Health / Rating": "Operational",
+      "Prior Week": "Operational",
+      "Change": "No change",
+      "Suppressed / Listing": "0",
+      "Open Cases / Viol.": "0",
+      "Status": "🟢",
+      "Unique Metric (Prior → Current)": "—",
+      "Notes / Flags": "No Issues"
+    }
+  ],
+  "listing_updates_and_ab_tests": {
+    "summary": "Summary: 4 Active  ·  0 Concluded This Week  ·  1 On Queue  ·  0 Issue / Blocked / Paused",
+    "experiments": [
+      {
+        "experiment_name": "B0CCSMDSY9 - 18 Piece Canning Kit Title Test",
+        "status": "Active",
+        "type": "Title",
+        "start_date": "Nov 21, 2026",
+        "initial_results_date": "Dec 1, 2026",
+        "conv_a": "0.102%",
+        "conv_b": "0.091%",
+        "diff_a_b": "0.011%",
+        "notes": "Initial results (Manage Your Experiments, Dec 7): conversion A 0.102% vs B 0.0913% (Amazon shows a difference of 0.0103%); units sold 37 vs 33; sales $925 vs $825; units from search 7 vs 12; sales from search $175 vs $300; units per unique visitor 0.001 for both; sample size 36,438 vs 36,159 visitors. Not final."
+      },
+      {
+        "experiment_name": "B08BKKQ2NL - Classic FM Title Test",
+        "status": "Active",
+        "type": "Title",
+        "start_date": "Nov 6, 2026",
+        "initial_results_date": "Nov 16, 2026",
+        "conv_a": "0.812%",
+        "conv_b": "0.707%",
+        "diff_a_b": "0.105%",
+        "notes": "Version A leads at 69% probability (Nov 6-12). Conversion: 0.812% vs. 0.707%; sales: $11,374 vs. $10,030."
+      },
+      {
+        "experiment_name": "B0DZ74BS2D - Compact FM Title Test",
+        "status": "Active",
+        "type": "Title",
+        "start_date": "Nov 6, 2026",
+        "initial_results_date": "Nov 16, 2026",
+        "conv_a": "0.103%",
+        "conv_b": "0.109%",
+        "diff_a_b": "-0.006%",
+        "notes": "Both versions recorded 1 unit sold, with conversion at 0.103% for Version A and 0.109% for Version B."
+      },
+      {
+        "experiment_name": "B0DVGW1DPG Premium FM Title Test",
+        "status": "Active",
+        "type": "Title",
+        "start_date": "Nov 1, 2026",
+        "initial_results_date": "Nov 11, 2026",
+        "conv_a": "0.578%",
+        "conv_b": "0.494%",
+        "diff_a_b": "0.084%",
+        "notes": "Version A leads at 69% probability (Nov 1-14). Conversion: 0.578% vs. 0.494%; sales: $8,428 vs. $7,106."
+      },
+      {
+        "experiment_name": "B0DZ74BS2D - Compact FM A+ Content Test",
+        "status": "On Queue",
+        "type": "A+ Content",
+        "start_date": "",
+        "initial_results_date": "",
+        "conv_a": "",
+        "conv_b": "",
+        "diff_a_b": "",
+        "notes": "Run it as an A+ A/B test in Manage Your Experiments once the Compact is eligible again"
+      }
+    ],
+    "main_image_impact_note": "3B. LISTING UPDATES IMPACT (MAIN IMAGE BEFORE vs AFTER)  ·  Latest data: Dec 5, 2026",
+    "main_image_impact": [
+      {
+        "Product": "18 Piece Canning Kit",
+        "Live date": "Nov 5, 2026",
+        "Sessions before → after": "3,619 → 3,513",
+        "Sessions change": "-106",
+        "Avg price before → after": "$20.17 → $24.99",
+        "Avg price change": "+$4.82",
+        "CVR before → after": "13.43% → 10.73%",
+        "CVR change (pts)": "-2.70",
+        "CTR before → after": "0.59% → 0.49%",
+        "CTR change (pts)": "-0.10"
+      },
+      {
+        "Product": "Classic Food Mill",
+        "Live date": "Nov 5, 2026",
+        "Sessions before → after": "18,408 → 21,236",
+        "Sessions change": "+2,828",
+        "Avg price before → after": "$45.93 → $47.99",
+        "Avg price change": "+$2.06",
+        "CVR before → after": "14.25% → 17.97%",
+        "CVR change (pts)": "+3.72",
+        "CTR before → after": "1.00% → 1.19%",
+        "CTR change (pts)": "+0.19"
+      },
+      {
+        "Product": "Premium Food Mill",
+        "Live date": "Nov 5, 2026",
+        "Sessions before → after": "7,679 → 7,809",
+        "Sessions change": "+130",
+        "Avg price before → after": "$52.99 → $52.99",
+        "Avg price change": "$0.00",
+        "CVR before → after": "7.83% → 13.42%",
+        "CVR change (pts)": "+5.59",
+        "CTR before → after": "0.93% → 0.65%",
+        "CTR change (pts)": "-0.28"
+      },
+      {
+        "Product": "Compact Food Mill",
+        "Live date": "Nov 5, 2026",
+        "Sessions before → after": "535 → 90",
+        "Sessions change": "-445",
+        "Avg price before → after": "$39.99 → $39.99",
+        "Avg price change": "$0.00",
+        "CVR before → after": "3.93% → 13.33%",
+        "CVR change (pts)": "+9.41",
+        "CTR before → after": "— → 0.54%",
+        "CTR change (pts)": "—"
+      }
+    ],
+    "promotional_alerts_note": "3C. PROMOTIONAL ALERTS  ·  Evergreen promos expiring within 14 days or overdue",
+    "promotional_alerts": [
+      {
+        "Event / Promotion": "Save $2 on Hungry Artisan 18 Piece Canning Set",
+        "Product": "Canning Kit",
+        "ASIN": "B0CCSMDSY9",
+        "Promo Type": "Coupon",
+        "Discount": "$2",
+        "Start Date": "Oct 9, 2026",
+        "End Date": "Nov 8, 2026",
+        "Days Left": "-29",
+        "Alert Status": "OVERDUE",
+        "Notes": "Review & renew"
+      },
+      {
+        "Event / Promotion": "Save $6 on Hungry Artisan Premium Food Mill",
+        "Product": "Premium FM",
+        "ASIN": "B0DVGW1DPG",
+        "Promo Type": "Coupon",
+        "Discount": "$6",
+        "Start Date": "Oct 20, 2026",
+        "End Date": "Nov 19, 2026",
+        "Days Left": "-18",
+        "Alert Status": "OVERDUE",
+        "Notes": "Review & renew"
+      },
+      {
+        "Event / Promotion": "Classic BTP - Brand Cart Abandoners",
+        "Product": "Classic FM",
+        "ASIN": "B08BKKQ2NL",
+        "Promo Type": "BTP",
+        "Discount": "20.0%",
+        "Start Date": "Oct 17, 2026",
+        "End Date": "Nov 30, 2026",
+        "Days Left": "-7",
+        "Alert Status": "OVERDUE",
+        "Notes": "Increase Classic Food Mill sales by retargeting cart abandoners and offering a more competitive BTP promo to encourage conversions."
+      },
+      {
+        "Event / Promotion": "BTP - High Intent Customers",
+        "Product": "All Excluding Classic",
+        "ASIN": "",
+        "Promo Type": "BTP",
+        "Discount": "10.0%",
+        "Start Date": "Oct 11, 2026",
+        "End Date": "Nov 30, 2026",
+        "Days Left": "-7",
+        "Alert Status": "OVERDUE",
+        "Notes": "Review & renew"
+      },
+      {
+        "Event / Promotion": "BTP - Brand Cart Abandoners",
+        "Product": "All Excluding Classic",
+        "ASIN": "",
+        "Promo Type": "BTP",
+        "Discount": "10.0%",
+        "Start Date": "Oct 11, 2026",
+        "End Date": "Nov 30, 2026",
+        "Days Left": "-7",
+        "Alert Status": "OVERDUE",
+        "Notes": "Review & renew"
+      }
+    ]
+  },
+  "open_cases": [
+    {
+      "Case / Ticket ID": "22710018171",
+      "Marketplace": "Amazon UK",
+      "Issue Type": "Other account issues",
+      "Subject / Issue Summary": "UK: Bill Document Submitted. Awating for approval.",
+      "Priority": "High",
+      "Status": "Work In Progress",
+      "Owner": "Wesley",
+      "Days Open": "65",
+      "Days Since Update": "0",
+      "Next Action": "Monitor"
+    }
+  ],
+  "pending_approvals": [
+    {
+      "Approval ID": "AP-10",
+      "Category": "Listings & A/B Tests",
+      "Topic": "Listing Change Calendar Updates",
+      "Question / Action Item for Justin": "Can I apply the draft Test Calendar rows, Image Impact tab and Promo Calendar to the live Listing Change Calendar?",
+      "Priority": "High",
+      "Approval Status": "Pending",
+      "Justin's Answer / Notes": "",
+      "Actioned": "FALSE"
+    },
+    {
+      "Approval ID": "AP-11",
+      "Category": "Listings & A/B Tests",
+      "Topic": "Canning Kit Title Test Freeze",
+      "Question / Action Item for Justin": "The Canning Kit title test started Nov 21, inside the Nov 21 to Dec 1 freeze on new tests. Was that approved?",
+      "Priority": "High",
+      "Approval Status": "Pending",
+      "Justin's Answer / Notes": "",
+      "Actioned": "FALSE"
+    },
+    {
+      "Approval ID": "AP-12",
+      "Category": "Listings & A/B Tests",
+      "Topic": "Stale Planned Tests",
+      "Question / Action Item for Justin": "Should the stale planned rows (T-003, T-004, T-010, T-011, T-012) be cancelled or updated?",
+      "Priority": "Medium",
+      "Approval Status": "Pending",
+      "Justin's Answer / Notes": "",
+      "Actioned": "FALSE"
+    }
+  ],
+  "priorities": {
+    "this_week": [
+      {
+        "Task ID": "TC-024",
+        "Priority": "Low",
+        "Category": "Listing & A/B Tests",
+        "Task / Action Item": "Main-image CTR impact tracking & brand-positioning text application",
+        "Status": "Recurring",
+        "Owner": "Wesley",
+        "Target Date": "2026-12-07",
+        "Context / Outcome": "Main-image CTR impact tracking is now live in Section 3B of Weekly Operations Report; apply approved “American Owned…” brand-positioning wording once confirmed.",
+        "Reference Tab / File": "Weekly Operations Report (Section 3B)",
+        "Notes": "CTR tracking live as of 2026-12-07; ongoing monitoring."
+      },
+      {
+        "Task ID": "TC-031",
+        "Priority": "Medium",
+        "Category": "Inventory & Replenishment",
+        "Task / Action Item": "Monitor on ongoing shipments",
+        "Status": "Recurring",
+        "Owner": "Wesley",
+        "Target Date": "2026-12-11",
+        "Context / Outcome": "Update status across all files for existing PO and replenishment update",
+        "Reference Tab / File": "Operation",
+        "Notes": "TBA"
+      },
+      {
+        "Task ID": "TC-036",
+        "Priority": "High",
+        "Category": "Listing & A/B Tests",
+        "Task / Action Item": "Review 5 overdue promos with Mae for renewal",
+        "Status": "Not Started",
+        "Owner": "Wesley",
+        "Target Date": "2026-12-11",
+        "Context / Outcome": "Review the 5 overdue evergreen promos flagged in Weekly Operations Report Section 3C (2 coupons: Canning Kit $2, Premium FM $6; 3 BTPs: Classic FM 20%, High Intent 10%, Brand Cart Abandoners 10%) with Mae to confirm which ones need renewal.",
+        "Reference Tab / File": "Weekly Operations Report (Section 3C)",
+        "Notes": "Check with Mae on renewal decisions."
+      }
+    ],
+    "next_week": []
+  }
+}
