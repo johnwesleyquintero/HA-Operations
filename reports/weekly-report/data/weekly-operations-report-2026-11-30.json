@@ -1,18 +1,20 @@
 {
   "metadata": {
+    "schema_version": "2.0",
     "title": "Hungry Artisan | Weekly Operations Report",
-    "reporting_period": "2026-11-30 to 2026-12-06",
-    "week_of": "2026-11-30",
+    "reporting_period": "2026-12-07 to 2026-12-13",
+    "week_of": "2026-12-07",
     "prepared_by": "Wesley",
-    "report_date": "2026-12-05",
-    "exported_at": "2026-12-04T16:39:05.262Z"
+    "report_date": "2026-12-08",
+    "exported_at": "2026-12-07T18:56:44.452Z",
+    "feed_backup_last_cached": "2026-12-07 23:45:14"
   },
   "kpis": {
-    "open_cases": "2",
+    "open_cases": "1",
     "overdue_stale_cases": "1",
     "pending_approvals": "3",
-    "inventory_supply_status": "WARN: 1 item(s) to look at · 3 open POs (12,678 u at port)",
-    "account_listing_health": "0 suppressed · 1 cases · 4 A/B tests"
+    "inventory_supply_status": "WARN: 1 item(s) to look at · 3 open POs (0 u at port)",
+    "account_listing_health": "0 suppressed · 0 cases · 4 A/B tests"
   },
   "inventory_and_supply": {
     "replenishment_and_po_actions": [
@@ -23,10 +25,10 @@
         "From": "AWD",
         "To": "TikTok",
         "Units": "24",
-        "Cover / Value": "44 d",
+        "Cover / Value": "39 d",
         "Due / PO By": "This Week",
         "Pool Avail.": "0",
-        "Feasibility / Status": "Shortfall (-24 u) · Below target"
+        "Feasibility / Status": "⛔ DO NOT SEND · Shortfall (-24 u) · Below target"
       },
       {
         "Action": "Place PO",
@@ -51,7 +53,8 @@
         "Units": "3,996",
         "ETD": "Nov 11, 2026",
         "ETA": "Nov 30, 2026",
-        "Status": "At port"
+        "Status": "Check AWD receipt",
+        "AWD Status": "IN TRANSIT"
       },
       {
         "Product": "Compact Food Mill",
@@ -60,7 +63,8 @@
         "Units": "2,784",
         "ETD": "Nov 11, 2026",
         "ETA": "Nov 30, 2026",
-        "Status": "At port"
+        "Status": "Check AWD receipt",
+        "AWD Status": "IN TRANSIT"
       },
       {
         "Product": "Premium Food Mill",
@@ -69,76 +73,135 @@
         "Units": "5,898",
         "ETD": "Nov 11, 2026",
         "ETA": "Nov 30, 2026",
-        "Status": "At port"
+        "Status": "Check AWD receipt",
+        "AWD Status": "IN TRANSIT"
       }
     ],
     "inbound_pipeline_summary": {
-      "At Port": "3 POs (12,678 units)",
+      "At Port": "0 POs (0 units)",
       "On Water / Ordered": "0 POs (0 units)",
       "Arrived": "18 POs (73,555 units)",
-      "Needs Attention": "Nothing needs attention",
-      "Replenishment (30d)": "3 sends (1,192 u) · 29 no status"
-    }
+      "Needs Attention": "Classic Food Mill",
+      "Replenishment (30d)": "3 sends (1,192 u) · 0 no status",
+      "AWD In Transit": "3 POs (12,678 units)",
+      "AWD Receiving": "0 POs (0 units)"
+    },
+    "replenishment_log_mcd": [
+      {
+        "From": "AWD",
+        "To": "TikTok FBT",
+        "Shipment ID": "IBR5769150771324490246",
+        "Product": "18 Piece Canning Kit",
+        "Units": "144",
+        "ETD": "Oct 16, 2026",
+        "ETA": "Oct 26, 2026",
+        "Status": "Receiving",
+        "MCD Shipments": "AMC0015150",
+        "Issues / Notes": "2026-11-08 4:26:02"
+      },
+      {
+        "From": "AWD",
+        "To": "FBA US",
+        "Shipment ID": "repl-5243603c-0df9-419b-8723-c83252ebc4e3",
+        "Product": "Compact Food Mill",
+        "Units": "1,000",
+        "ETD": "Nov 26, 2026",
+        "ETA": "Dec 10, 2026",
+        "Status": "Receiving",
+        "MCD Shipments": "FBA19YPH7Z8C",
+        "Issues / Notes": "Split by Amazon into 10: FBA19YPH7Z8C (104), FBA19YPJC0L6 (216), FBA19YPG6SP5 (32), FBA19YPKBY4P (160), FBA19YPH1M2G (48), FBA19YPLHXZN (24), FBA19YPGFBD2 (40), FBA19YPJ09T1 (112), FBA19YPJVNCL (240), FBA19YPH05ZC (24) = 1,000 total"
+      },
+      {
+        "From": "AWD",
+        "To": "TikTok FBT",
+        "Shipment ID": "IBR5770126130998710790",
+        "Product": "Compact Food Mill",
+        "Units": "96",
+        "ETD": "Dec 4, 2026",
+        "ETA": "Dec 7, 2026",
+        "Status": "Shipped",
+        "MCD Shipments": "AMC0017060",
+        "Issues / Notes": "In Transit"
+      },
+      {
+        "From": "AWD",
+        "To": "Walmart WFS",
+        "Shipment ID": "5526515WFB",
+        "Product": "Premium Food Mill",
+        "Units": "96",
+        "ETD": "Dec 4, 2026",
+        "ETA": "Dec 11, 2026",
+        "Status": "Shipped",
+        "MCD Shipments": "AMC0017062",
+        "Issues / Notes": "In Transit"
+      }
+    ]
   },
   "account_and_channel_health": [
     {
       "Platform": "🇺🇸 Amazon US",
-      "Health / Rating": "980",
-      "Prior Week": "948",
-      "Change": "32",
+      "Health / Rating": "992",
+      "Prior Week": "980",
+      "Change": "12",
       "Suppressed / Listing": "0",
       "Open Cases / Viol.": "0",
       "Status": "🟢",
+      "Unique Metric (Prior → Current)": "Buy Box %: 96% → 97%",
       "Notes / Flags": "No issues"
     },
     {
       "Platform": "🇨🇦 Amazon CA",
       "Health / Rating": "252",
-      "Prior Week": "248",
-      "Change": "4",
+      "Prior Week": "252",
+      "Change": "0",
       "Suppressed / Listing": "0",
       "Open Cases / Viol.": "0",
       "Status": "🟢",
+      "Unique Metric (Prior → Current)": "—",
       "Notes / Flags": "No issues"
     },
     {
       "Platform": "🇬🇧 Amazon UK",
       "Health / Rating": "216",
-      "Prior Week": "208",
-      "Change": "8",
+      "Prior Week": "216",
+      "Change": "0",
       "Suppressed / Listing": "0",
       "Open Cases / Viol.": "0",
       "Status": "🟢",
-      "Notes / Flags": "listing reinstated  0 issues."
+      "Unique Metric (Prior → Current)": "—",
+      "Notes / Flags": "Monitoring Full Access"
     },
     {
       "Platform": "🛒 Walmart",
-      "Health / Rating": "4.62",
-      "Prior Week": "4.59",
-      "Change": "0.03",
-      "Suppressed / Listing": "95%",
+      "Health / Rating": "4.57",
+      "Prior Week": "4.62",
+      "Change": "-0.05",
+      "Suppressed / Listing": "0",
       "Open Cases / Viol.": "0",
       "Status": "🟢",
+      "Unique Metric (Prior → Current)": "Listing Score: 95% → 97%",
       "Notes / Flags": "No new Issues"
     },
     {
       "Platform": "🎵 TikTok Shop",
-      "Health / Rating": "201/200",
-      "Prior Week": "201/200",
-      "Change": "No change",
-      "Suppressed / Listing": "—",
-      "Open Cases / Viol.": "1",
-      "Status": "🟡",
-      "Notes / Flags": "Region Access; No resolution. Asked help from Juls in PDP Screenshot."
+      "Health / Rating": "201",
+      "Prior Week": "201",
+      "Change": "0",
+      "Suppressed / Listing": "0",
+      "Open Cases / Viol.": "0",
+      "Status": "🟢",
+      "Unique Metric (Prior → Current)": "—",
+      "Notes / Flags": "MP to be closed; Cased not needed."
     },
     {
       "Platform": "🛍️ Shopify",
       "Health / Rating": "Operational",
       "Prior Week": "Operational",
       "Change": "No change",
-      "Suppressed / Listing": "—",
+      "Suppressed / Listing": "0",
       "Open Cases / Viol.": "0",
       "Status": "🟢",
+      "Unique Metric (Prior → Current)": "—",
       "Notes / Flags": "No Issues"
     }
   ],
@@ -151,10 +214,10 @@
         "type": "Title",
         "start_date": "Nov 21, 2026",
         "initial_results_date": "Dec 1, 2026",
-        "conv_a": "",
-        "conv_b": "",
-        "diff_a_b": "",
-        "notes": "Started Nov 21; projected initial results Dec 1."
+        "conv_a": "0.102%",
+        "conv_b": "0.091%",
+        "diff_a_b": "0.011%",
+        "notes": "Initial results (Manage Your Experiments, Dec 7): conversion A 0.102% vs B 0.0913% (Amazon shows a difference of 0.0103%); units sold 37 vs 33; sales $925 vs $825; units from search 7 vs 12; sales from search $175 vs $300; units per unique visitor 0.001 for both; sample size 36,438 vs 36,159 visitors. Not final."
       },
       {
         "experiment_name": "B08BKKQ2NL - Classic FM Title Test",
@@ -201,55 +264,94 @@
         "notes": "Run it as an A+ A/B test in Manage Your Experiments once the Compact is eligible again"
       }
     ],
-    "main_image_impact_note": "3B. LISTING UPDATES IMPACT (MAIN IMAGE BEFORE vs AFTER)  ·  Latest data: Dec 2, 2026",
+    "main_image_impact_note": "3B. LISTING UPDATES IMPACT (MAIN IMAGE BEFORE vs AFTER)  ·  Latest data: Dec 5, 2026",
     "main_image_impact": [
       {
+        "Product": "18 Piece Canning Kit",
+        "Live date": "Nov 5, 2026",
+        "Sessions before → after": "3,619 → 3,513",
+        "Sessions change": "-106",
+        "Avg price before → after": "$20.17 → $24.99",
+        "Avg price change": "+$4.82",
+        "CVR before → after": "13.43% → 10.73%",
+        "CVR change (pts)": "-2.70",
+        "CTR before → after": "0.59% → 0.49%",
+        "CTR change (pts)": "-0.10"
+      },
+      {
         "Product": "Classic Food Mill",
-        "Live Date": "Nov 5, 2026",
-        "Window": "FULL: 4 weeks vs 4 weeks",
-        "Sessions (Pre → Post)": "18,408 → 21,236",
-        "CVR Before": "14.25%",
-        "CVR After": "17.95%",
-        "CVR Δ": "+3.70%",
-        "Price (Pre → Post)": "$45.93 → $47.99",
-        "Price Δ": "+4.5%",
-        "Read / Takeaway": "Discount days in the window (12 before, 0 after): check the promo effect."
+        "Live date": "Nov 5, 2026",
+        "Sessions before → after": "18,408 → 21,236",
+        "Sessions change": "+2,828",
+        "Avg price before → after": "$45.93 → $47.99",
+        "Avg price change": "+$2.06",
+        "CVR before → after": "14.25% → 17.97%",
+        "CVR change (pts)": "+3.72",
+        "CTR before → after": "1.00% → 1.19%",
+        "CTR change (pts)": "+0.19"
       },
       {
         "Product": "Premium Food Mill",
-        "Live Date": "Nov 5, 2026",
-        "Window": "FULL: 4 weeks vs 4 weeks",
-        "Sessions (Pre → Post)": "7,679 → 7,809",
-        "CVR Before": "7.83%",
-        "CVR After": "13.39%",
-        "CVR Δ": "+5.57%",
-        "Price (Pre → Post)": "$52.99 → $52.99",
-        "Price Δ": "0.0%",
-        "Read / Takeaway": "Change is larger than usual noise: still check the events log and title tests."
+        "Live date": "Nov 5, 2026",
+        "Sessions before → after": "7,679 → 7,809",
+        "Sessions change": "+130",
+        "Avg price before → after": "$52.99 → $52.99",
+        "Avg price change": "$0.00",
+        "CVR before → after": "7.83% → 13.42%",
+        "CVR change (pts)": "+5.59",
+        "CTR before → after": "0.93% → 0.65%",
+        "CTR change (pts)": "-0.28"
       },
       {
         "Product": "Compact Food Mill",
-        "Live Date": "Nov 5, 2026",
-        "Window": "FULL: 4 weeks vs 4 weeks",
-        "Sessions (Pre → Post)": "535 → 90",
-        "CVR Before": "3.93%",
-        "CVR After": "13.33%",
-        "CVR Δ": "+9.41%",
-        "Price (Pre → Post)": "$39.99 → $39.99",
-        "Price Δ": "0.0%",
-        "Read / Takeaway": "Low traffic: do not read."
+        "Live date": "Nov 5, 2026",
+        "Sessions before → after": "535 → 90",
+        "Sessions change": "-445",
+        "Avg price before → after": "$39.99 → $39.99",
+        "Avg price change": "$0.00",
+        "CVR before → after": "3.93% → 13.33%",
+        "CVR change (pts)": "+9.41",
+        "CTR before → after": "— → 0.54%",
+        "CTR change (pts)": "—"
+      }
+    ],
+    "promotional_alerts_note": "3C. PROMOTIONAL ALERTS  ·  Evergreen promos expiring within 14 days or overdue",
+    "promotional_alerts": [
+      {
+        "Event / Promotion": "Classic BTP - Brand Cart Abandoners",
+        "Product": "Classic FM",
+        "ASIN": "B08BKKQ2NL",
+        "Promo Type": "BTP",
+        "Discount": "20.0%",
+        "Start Date": "Oct 17, 2026",
+        "End Date": "Nov 30, 2026",
+        "Days Left": "-8",
+        "Alert Status": "OVERDUE",
+        "Notes": "Increase Classic Food Mill sales by retargeting cart abandoners and offering a more competitive BTP promo to encourage conversions."
       },
       {
-        "Product": "18 Piece Canning Kit",
-        "Live Date": "Nov 5, 2026",
-        "Window": "FULL: 4 weeks vs 4 weeks",
-        "Sessions (Pre → Post)": "3,619 → 3,513",
-        "CVR Before": "13.43%",
-        "CVR After": "10.73%",
-        "CVR Δ": "-2.70%",
-        "Price (Pre → Post)": "$20.17 → $24.99",
-        "Price Δ": "+23.9%",
-        "Read / Takeaway": "Price moved +24%: do not credit the image."
+        "Event / Promotion": "BTP - High Intent Customers",
+        "Product": "All Excluding Classic",
+        "ASIN": "",
+        "Promo Type": "BTP",
+        "Discount": "10.0%",
+        "Start Date": "Oct 11, 2026",
+        "End Date": "Nov 30, 2026",
+        "Days Left": "-8",
+        "Alert Status": "OVERDUE",
+        "Notes": "Review & renew"
+      },
+      {
+        "Event / Promotion": "BTP - Brand Cart Abandoners",
+        "Product": "All Excluding Classic",
+        "ASIN": "",
+        "Promo Type": "BTP",
+        "Discount": "10.0%",
+        "Start Date": "Oct 11, 2026",
+        "End Date": "Nov 30, 2026",
+        "Days Left": "-8",
+        "Alert Status": "OVERDUE",
+        "Notes": "Review & renew"
       }
     ]
   },
@@ -262,21 +364,9 @@
       "Priority": "High",
       "Status": "Work In Progress",
       "Owner": "Wesley",
-      "Days Open": "63",
-      "Days Since Update": "3",
+      "Days Open": "66",
+      "Days Since Update": "1",
       "Next Action": "Monitor"
-    },
-    {
-      "Case / Ticket ID": "202612021112500166",
-      "Marketplace": "TikTok",
-      "Issue Type": "Pricing / Listing",
-      "Subject / Issue Summary": "Assistance Needed: Customer-Facing Pricing Discrepancy on TikTok Shop",
-      "Priority": "High",
-      "Status": "Work In Progress",
-      "Owner": "Juls",
-      "Days Open": "3",
-      "Days Since Update": "2",
-      "Next Action": "Await TikTok Shop technical team escalation / investigation response"
     }
   ],
   "pending_approvals": [
@@ -314,115 +404,42 @@
   "priorities": {
     "this_week": [
       {
-        "Task ID": "TC-005",
-        "Priority": "Medium",
-        "Category": "Inventory & Replenishment",
-        "Task / Action Item": "TikTok 96 Compact FM",
-        "Status": "Completed",
-        "Owner": "Wesley",
-        "Target Date": "",
-        "Context / Outcome": "Restock by Justin from Slack",
-        "Reference Tab / File": "",
-        "Notes": ""
-      },
-      {
-        "Task ID": "TC-006",
-        "Priority": "Medium",
-        "Category": "Inventory & Replenishment",
-        "Task / Action Item": "Walmart 96 Premium FM",
-        "Status": "Completed",
-        "Owner": "Wesley",
-        "Target Date": "",
-        "Context / Outcome": "Restock by Justin from Slack",
-        "Reference Tab / File": "",
-        "Notes": ""
-      },
-      {
-        "Task ID": "TC-020",
-        "Priority": "High",
-        "Category": "Shipping & Logistics",
-        "Task / Action Item": "Prepare 3PL Rate Comparison for Justin review (formulas, scope, destination delivery)",
-        "Status": "Completed",
-        "Owner": "Wesley",
-        "Target Date": "",
-        "Context / Outcome": "Validated existing price map, equivalent service scope, and missing Amazon destination-delivery costs for Justin's review (keeping quoted/modeled/assumed/unknown distinct). Forwarder quoting is on hold—Justin will let Wesley know if/when quotes are needed.",
-        "Reference Tab / File": "projects/R6-logistics-optimization/; todo/to-do.md",
-        "Notes": "Concluded by Justin in meeting (Dec 4, 2026): done, happy with our research, no further action needed from Wesley."
-      },
-      {
-        "Task ID": "TC-021",
-        "Priority": "High",
-        "Category": "Reporting & Sales",
-        "Task / Action Item": "November Actuals Update",
-        "Status": "Completed",
-        "Owner": "Wesley",
-        "Target Date": "",
-        "Context / Outcome": "Collect all data source from Monthly Sales Report Staging and add to HA Inventory Planning.",
-        "Reference Tab / File": "2026-12-03-operations-meeting",
-        "Notes": "Justin only needs monthly units orders + B2B or equivalent on other marketplaces for demand forecasting workflow."
-      },
-      {
-        "Task ID": "TC-022",
-        "Priority": "Medium",
-        "Category": "Shipping & Logistics",
-        "Task / Action Item": "Inbound status update",
-        "Status": "Completed",
-        "Owner": "Wesley",
-        "Target Date": "",
-        "Context / Outcome": "Updated FX261007 and FX261006 to \"At port\" (Arrived at port: 2026-11-29, in transit to AWD) and verified the new Arrived at port / Received at AWD status logic across all POs in HA Shipping Tracker.",
-        "Reference Tab / File": "HA Shipping Tracker · POs; Slack; todo/*-grok-audit.md",
-        "Notes": "Verified by Wesley on Slack (Dec 4, 2026): confirmed \"At port\" and \"Received at AWD\" status logic works properly. Repeated open item across Nov 30–Dec 4 audits."
-      },
-      {
-        "Task ID": "TC-029",
-        "Priority": "Medium",
-        "Category": "Shipping & Logistics",
-        "Task / Action Item": "Pending 3PL rate card follow-ups (Matrix Fulfillment & PCLA)",
-        "Status": "Completed",
-        "Owner": "Wesley",
-        "Target Date": "",
-        "Context / Outcome": "Closed out pending 3PL rate card follow-ups (Matrix Fulfillment & PCLA). Justin concluded the R6 project and selected AWD based on the provided rate comparison; no further 3PL outreach needed.",
-        "Reference Tab / File": "Email & WhatsApp outreach",
-        "Notes": "Per Wesley (Dec 4, 2026): Justin concluded R6 and chose AWD over 3PL options after reviewing the rate comparison. Matrix Fulfillment (Robert Sefaradi) and PCLA follow-ups closed with no further action required."
-      },
-      {
-        "Task ID": "TC-030",
-        "Priority": "Medium",
-        "Category": "Inventory & Replenishment",
-        "Task / Action Item": "Log Amazon UK Nov 2026 actuals in HA Inventory Plan",
-        "Status": "Completed",
-        "Owner": "Wesley",
-        "Target Date": "",
-        "Context / Outcome": "Logged Amazon UK November 2026 sales actuals provided by Justin on Slack into the HA Inventory Plan Actuals tab (completing the remaining item from Nov 2026 actuals).",
-        "Reference Tab / File": "HA Inventory Plan · Actuals; Slack",
-        "Notes": "Provided by Justin on Slack (Dec 4, 2026) due to pending Amazon UK business report access."
-      }
-    ],
-    "next_week": [
-      {
         "Task ID": "TC-024",
         "Priority": "Low",
         "Category": "Listing & A/B Tests",
         "Task / Action Item": "Main-image CTR impact tracking & brand-positioning text application",
-        "Status": "Not Started",
+        "Status": "Recurring",
         "Owner": "Wesley",
-        "Target Date": "",
-        "Context / Outcome": "Resume after temporary focus: track CTR of USA/FDA-badge image; apply approved “American Owned…” wording once confirmed.",
-        "Reference Tab / File": "todo/to-do.md (Deferred); ab-test/",
-        "Notes": "Explicitly deferred pending meeting/reprioritization."
+        "Target Date": "2026-12-07",
+        "Context / Outcome": "Main-image CTR impact tracking is now live in Section 3B of Weekly Operations Report; apply approved “American Owned…” brand-positioning wording once confirmed.",
+        "Reference Tab / File": "Weekly Operations Report (Section 3B)",
+        "Notes": "CTR tracking live as of 2026-12-07; ongoing monitoring."
       },
       {
         "Task ID": "TC-031",
         "Priority": "Medium",
         "Category": "Inventory & Replenishment",
         "Task / Action Item": "Monitor on ongoing shipments",
+        "Status": "Recurring",
+        "Owner": "Wesley",
+        "Target Date": "2026-12-11",
+        "Context / Outcome": "Update status across all files for existing PO and replenishment update",
+        "Reference Tab / File": "Weekly Operations Report (1C. Replenishment Log MCD)",
+        "Notes": "Updated all data source for planning and 3 MCDs and 1 FBA ; ongoing monitoring."
+      },
+      {
+        "Task ID": "TC-036",
+        "Priority": "High",
+        "Category": "Listing & A/B Tests",
+        "Task / Action Item": "Review 5 overdue promos with Mae for renewal",
         "Status": "In Progress",
         "Owner": "Wesley",
-        "Target Date": "",
-        "Context / Outcome": "Update status across all files for existing PO and replenishment update",
-        "Reference Tab / File": "Operation",
-        "Notes": "TBA"
+        "Target Date": "2026-12-11",
+        "Context / Outcome": "Review the 5 overdue evergreen promos flagged in Weekly Operations Report Section 3C (2 coupons: Canning Kit $2, Premium FM $6; 3 BTPs: Classic FM 20%, High Intent 10%, Brand Cart Abandoners 10%) with Mae to confirm which ones need renewal. Update 12/08: Tracking updated to new coupons.",
+        "Reference Tab / File": "Weekly Operations Report (Section 3C) / Promo & Pricing Tracker Updated 2026-12-08",
+        "Notes": "Messaged Mae on Slack 12/08 — Mae replied: coupons rescheduled after BFCM, BTP she will add to proposal for 1:1."
       }
-    ]
+    ],
+    "next_week": []
   }
 }
