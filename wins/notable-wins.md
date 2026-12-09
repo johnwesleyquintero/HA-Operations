@@ -87,7 +87,7 @@ A win should describe the problem, what changed, and the evidence or reported ou
 
 **Boundary:** This records the completed R6 research and management decision. It does not claim quantified savings, prove AWD is always the lowest-cost route, select a freight forwarder, or approve a shipment reroute. The separate future direction to benchmark AGL against DDP options while retaining AWD is not a reopening of R6.
 
-**Evidence:** Updated HA Reporting Hub TODO export supplied by Wesley on December 5, 2026; related records: [R6 project close-out](../projects/R6-logistics-optimization/R6-logistics-optimization.md), [rate-card archive](../projects/R6-logistics-optimization/3PL-Rate-Cards-FF-Quote/README.md), and [current priorities](../todo/to-do.md).
+**Evidence:** Updated HA Reporting Hub TODO export supplied by Wesley on December 5, 2026; related records: [R6 project close-out](../archive/2026-role-transition/R6-logistics-optimization/R6-logistics-optimization.md), [rate-card archive](../archive/2026-role-transition/R6-logistics-optimization/3PL-Rate-Cards-FF-Quote/README.md), and [current priorities](../todo/to-do.md).
 
 **Record type:** User-reported completed project outcome and management decision; no independent audit of all provider source documents performed in this documentation update.
 

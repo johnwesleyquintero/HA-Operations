@@ -53,7 +53,7 @@ Use this section as the fast-access index. Links are grouped by **operational fu
 |---|---|
 | HA Listing Change Calendar | [Open Calendar](https://docs.google.com/spreadsheets/d/1L5jMrKAYBrO1Q6lrg1fdAKKjkiDS3jgxw6F9STgmD7g/edit?gid=101#gid=101) — Listing changes, experiments, and seasonal updates. |
 | HA Promo & Pricing Tracker | [Open Tracker](https://docs.google.com/spreadsheets/d/15lhLdBn4BsS2gDUMA-phiwnq_SxsQZ5tcqHDdI1wPlc/edit?gid=1677883015#gid=1677883015) — Promotions and pricing review. |
-| TikTok Shop Retail Pricing & Promotion Playbook | [Open Playbook](knowledge-based/reference/tiktok-shop-retail-pricing-promotion-playbook.md) — Variation-level retail/promotion setup, List Price controls, PDP observations, and verification log. |
+| TikTok Shop Retail Pricing & Promotion Playbook | [Open Playbook](archive/2026-role-transition/TikTok-and-label-workflows/tiktok-shop-retail-pricing-promotion-playbook.md) — Variation-level retail/promotion setup, List Price controls, PDP observations, and verification log. |
 | HA Title Proposal — A/B Test Planning | [Open Spreadsheet](https://docs.google.com/spreadsheets/d/1qU2f08uGHH8-rvI0RvUxfyDwqH3slvxkv8tQl9V83wQ/edit?gid=337506462#gid=337506462) — Proposed title tests and planning. |
 | HA Creative & Brand Assets | [Open Folder](https://drive.google.com/drive/folders/1cuNij3bOBUQ1-3rsA_3Z6zwgFA2TZTOu) — Shared creative and brand materials. |
 | Amazon US Listing Assets — Main & Secondary Images | [Open Folder](https://drive.google.com/drive/u/0/folders/1hkTlivXsMzQ-Qe--adA9g37inYBPXYlv) — Product media for listing reviews and A/B test preparation. |
@@ -235,27 +235,9 @@ Track each reimbursement record at the claim or transaction level, with enough d
 </details>
 
 <details>
-<summary><strong>A/B Testing & Listing Optimization</strong></summary>
+<summary><strong>Historical Listing & A/B Testing References</strong></summary>
 
-| Resource | Purpose |
-|---|---|
-| HA Listing Change Calendar | [Open Spreadsheet](https://docs.google.com/spreadsheets/d/1L5jMrKAYBrO1Q6lrg1fdAKKjkiDS3jgxw6F9STgmD7g/edit?gid=665021760#gid=665021760) — Track experiments, listing changes, seasonal updates, and related projects. |
-| A/B Testing & Listing Change Planning | [Open README](ab-test/README.md) — Timeline interpretation, events/freezes, queued listing work, and scheduling guardrails. |
-| 🔁 [Weekly Mon] A/B Test Log Update — Live / Pending / Completed | [Open Asana Task](https://app.asana.com/1/1211857003594679/project/1218837550901608/task/1215939432482640?focus=true) — Weekly log for live, pending, and completed experiments. |
-| Premium Food Mill — Next MYE Title Experiment (B0DVGW1DPG) | [Open Asana Subtask](https://app.asana.com/1/1211857003594679/project/1218837550901608/task/1220029531729211) — Submitted Oct 30; Pending Content Approval; scheduled start Nov 1. Not confirmed live—verify approval and actual start in Seller Central. |
-| Promo & Pricing Tracker — Review Priorities | [Open Review Guide](ab-test/promo-pricing-tracker.md) — Near-end promotions, owner follow-ups for Mae, and recommended decisions by marketplace. |
-| Listing Change Calendar — Draft Notes | [Open Draft](ab-test/listing-change-calendar.md) — Internal reference for test rows, seasonal rotations, update projects, and proposed schedule conflicts. Not shared with Justin. |
-| Amazon Manage Your Experiments (MYE) | [Open MYE Dashboard](https://sellercentral.amazon.com/experiments/dashboard) — Manage eligible listing experiments and review results. |
-| HA Creative & Brand Assets | [Open Folder](https://drive.google.com/drive/folders/1cuNij3bOBUQ1-3rsA_3Z6zwgFA2TZTOu) |
-| HA A-B Testing Recommendation | [Open Folder](https://drive.google.com/drive/folders/1VRScy9a-mWKtuKjIPHTOlgBXR56YYwtj) |
-| HA Promo & Pricing Tracker | [Open Spreadsheet](https://docs.google.com/spreadsheets/d/15lhLdBn4BsS2gDUMA-phiwnq_SxsQZ5tcqHDdI1wPlc/edit?gid=1677883015#gid=1677883015) |
-| Amazon A+ Content Manager | [Open A+ Content Manager](https://sellercentral.amazon.com/enhanced-content/content-manager) — Manage A+ content. |
-| Amazon US Listing Inventory | [Open Manage Inventory](https://sellercentral.amazon.com/myinventory/inventory) |
-| Amazon CA Listing Inventory | [Open Manage Inventory](https://sellercentral.amazon.ca/myinventory/inventory) |
-| Amazon UK Listing Inventory | [Open Manage Inventory](https://sellercentral.amazon.co.uk/myinventory/inventory) |
-| Amazon US Manage Promotions  | [Open Manage Inventory](https://sellercentral.amazon.com/promotion-central/dashboard?status=UPCOMING%2CRUNNING) |
-| Amazon CA Manage Promotions  | [Open Manage Inventory](https://sellercentral.amazon.ca/promotion-central/dashboard?status=UPCOMING%2CRUNNING) |
-| Amazon UK Manage Promotions  | [Open Manage Inventory](https://sellercentral.amazon.co.uk/promotion-central/dashboard?status=UPCOMING%2CRUNNING) |
+These responsibilities moved to Juls under the 2027 role. Historical planning documents are retained in the [2026 role-transition archive](archive/2026-role-transition/README.md); do not treat them as Wesley's current ownership.
 
 </details>
 
@@ -305,11 +287,11 @@ Central index for Hungry Artisan's standard operating procedures, logistics work
 | Project / Resource | Doc |
 |---|---|
 | Projects Index & Working Rules | [Open Projects README](projects/README.md) |
-| R6 - Logistics Optimization (Closed Dec 4, 2026) | [Project Brief](projects/R6-logistics-optimization/R6-logistics-optimization.md) |
-| R6 - Recovery Document (Archived) | [Open Recovery Document](projects/R6-logistics-optimization/R6-recovery.md) |
+| R6 - Logistics Optimization (Closed Dec 4, 2026) | [Project Brief](archive/2026-role-transition/R6-logistics-optimization/R6-logistics-optimization.md) |
+| R6 - Recovery Document (Archived) | [Open Recovery Document](archive/2026-role-transition/R6-logistics-optimization/R6-recovery.md) |
 | Live Shipment Logistics Comparison | [Workbook Link](https://docs.google.com/spreadsheets/d/1kHKgk26CfQT1QtTZmA09Qf7l5dMD5mijonewIB6E1Ug/edit?gid=100#gid=100) |
 | RFQ Knowledge Base | [RFQ Reference](knowledge-based/rfq-kb.md) |
-| TikTok Shipment Label Workaround | [Project Record](projects/label-resizer/tiktok-shipment-label-workaround.md) · [Label Resizer Tool](https://github.com/johnwesleyquintero/amazon-label-resizer) |
+| TikTok Shipment Label Workaround | [Project Record](archive/2026-role-transition/TikTok-and-label-workflows/tiktok-shipment-label-workaround.md) · [Label Resizer Tool](https://github.com/johnwesleyquintero/amazon-label-resizer) |
 
 </details>
 
@@ -325,20 +307,27 @@ Central index for Hungry Artisan's standard operating procedures, logistics work
 </details>
 
 
-## My Scope — E-commerce Operations Specialist
+## Current Role — Operations Specialist (2027)
 
-**Primary focus:** Keep Hungry Artisan's marketplace operations healthy, maintain reliable inventory and shipment execution, improve listings and promotions, and make operational status and risks visible to Justin.
+**Primary lane:** Supply and platform operations. Keep products in stock, in the right markets, and on healthy accounts; confirm supply and platform readiness before launches.
 
-- **Marketplace health & support:** Monitor Amazon US/CA/UK, Walmart, and TikTok Shop health; investigate suppressed listings, account or policy issues, Buy Box changes, and open support cases; follow issues through to verified resolution.
-- **Inventory & fulfillment:** Monitor FBA/AWD and other channel inventory, replenishment, receiving/check-in discrepancies, stranded or unfulfillable stock, shipment status, and inventory records. Coordinate inbound shipments and fulfillment workflows across Amazon, Walmart WFS, and TikTok FBT as applicable.
-- **Listings, creative & conversion:** Maintain listing quality, images, A+ content, seasonal updates, pricing and promotions; track Manage Your Experiments (MYE) and listing-change plans, and coordinate timing so overlapping changes do not undermine measurement.
-- **Reporting & operational records:** Maintain the weekly operations report and trackers for account health, inventory, cases, creative/tests, promotions, and logistics. Keep case notes, SOPs, and project records current, and distinguish confirmed facts from estimates or pending decisions.
-- **Logistics optimization (R6, closed Dec 4 2026):** Seven providers' rate cards were collected, the comparison was prepared for Justin, and Justin retained AWD over the evaluated 3PL alternatives. Preserve the comparison as reference material; no further R6 3PL outreach is required. Separate future direction: benchmark AGL against DDP options while retaining AWD, when relevant pricing is available.
-- **Process improvement & documentation:** Maintain useful SOPs, shipment-label workflows, and lightweight operational tools where they remove a real bottleneck; prefer auditable, simple improvements over unnecessary infrastructure.
+- **Inventory & replenishment:** Demand forecasts and reorder recommendations across Amazon US/CA/UK; FBA/AWD/inbound visibility; days of cover; stranded, unfulfillable and aged inventory; weekly Inventory and Shipping Tracker maintenance.
+- **Shipments & supply chain:** FBA and 3PL movements; China-to-US/CA/UK inbound from quote to delivery; at least three competitive quotes per China shipment (AGL + two alternatives); forwarder performance; TCO and landed-cost records; supplier coordination; shipment reconciliation and escalation.
+- **Account health & cases:** Daily Amazon US/CA/UK and Walmart checks; Amazon/Walmart case ownership; listing-status detection; content issues routed to Juls; account/inventory issues handled by Wesley; cases progressed or resolved within seven days.
+- **Buy Box & brand protection:** Monitor Buy Box losses; report hijackers/unauthorized sellers and handle IP complaints. Content-side Brand Registry work (A+, Store, Vine) belongs to Juls.
+- **Channel operations:** Amazon US/CA/UK, Walmart, and Shopify orders/fulfillment/inventory sync (Shopify content belongs to Juls). Weekly report to Justin every Monday by 8AM EST.
+- **Launch readiness:** Own PO, inbound and FBA readiness; formal stock-readiness sign-off; follow the Launch RACI from 90 days before to 30 days after launch.
+- **Coupon inventory gate:** Supply low-stock and excess-stock signals; Juls owns coupon execution.
+- **Production support:** Provide design/production capacity when Juls requests it; Juls sets scope, quality and priorities.
+- **Systems & SOPs:** Document owned processes, review SOPs quarterly, update after failures, recommend friction removal and automation, and implement approved process changes.
 
-**Reporting and decision ownership:** Justin is now the management point for priorities, weekly business reviews/L10, cross-team alignment, escalations, and approvals previously handled by Victoria. My responsibility is to execute the agreed operational scope, report progress and risks clearly, raise blockers early, and obtain Justin's direction when priorities conflict or a decision/approval is needed. Do not assume additional management responsibilities without alignment.
+**Moved to Juls:** A/B testing, listing optimization, Vine/review analysis, coupon management, brand stores/content/creative deployment, seller feedback, catalog variations, and price parity. Live tests require a full-context handoff until Juls takes them over.
 
-**Working boundary:** This section summarizes my working scope; live trackers, Asana tasks, case records, and approved SOPs remain the sources of truth for current status, deadlines, and task-specific instructions.
+**Ending:** TikTok Shop and Meta tasks are ending and are no longer part of this role.
+
+**Reporting and decision ownership:** Justin is the management point for priorities, weekly business reviews/L10, cross-team alignment, escalations, and approvals. Wesley executes the agreed operational scope, reports progress and risks, raises blockers early, and obtains Justin's direction when priorities conflict or approval is needed.
+
+**Source:** [2027 Operations Specialist role reference](role/2027-operations-specialist.md). The issued Job Description remains the role authority. Live trackers, Asana, Seller Central, Walmart Seller Center, Shopify, approved SOPs, and source communications remain authoritative for current status.
 
 ---
 

@@ -134,14 +134,14 @@ The following items remain recorded as deferred or awaiting reprioritization. Th
 - **Context:** Justin and Wesley were told that contacts in the Amazon space also use China-based logistics. A rate as low as **$1.25/kg** was reported by the contact; this is an unverified indicative rate, not a formal quote or comparable landed cost.
 - **Next:** Resume after the standard 3PL pricing comparison, if still relevant. Then request a formal, itemized quote and confirm service scope, origin/pickup, destination, chargeable-weight basis, minimums, exclusions, transit time, and additional fees.
 - **Status:** Deferred until the next meeting / reprioritization.
-- **Related:** [R6 Project Brief](../projects/R6-logistics-optimization/R6-logistics-optimization.md) · [R6 Recovery Document](../projects/R6-logistics-optimization/R6-recovery.md)
+- **Related:** [R6 Project Brief](../archive/2026-role-transition/R6-logistics-optimization/R6-logistics-optimization.md) · [R6 Recovery Document](../archive/2026-role-transition/R6-logistics-optimization/R6-recovery.md)
 
 ### 2. Main-image change — establish CTR impact tracking
 
 - **Context:** Mae asked how to track the CTR impact of the main-image change. Justin also asked whether the new USA/FDA-badge main image had affected Classic and Premium listings.
 - **Next:** Resume after the temporary 3PL-only focus. Use the existing tracker and consistent reporting windows; do not attribute results to the image without accounting for overlapping changes and traffic sources.
 - **Status:** Deferred until the next meeting / reprioritization.
-- **Related:** [Listing Change Calendar](https://docs.google.com/spreadsheets/d/1L5jMrKAYBrO1Q6lrg1fdAKKjkiDS3jgxw6F9STgmD7g/edit?gid=101#gid=101) · [A/B Testing & Listing Planning](../ab-test/README.md)
+- **Related:** [Listing Change Calendar](https://docs.google.com/spreadsheets/d/1L5jMrKAYBrO1Q6lrg1fdAKKjkiDS3jgxw6F9STgmD7g/edit?gid=101#gid=101) · [A/B Testing & Listing Planning](../archive/2026-role-transition/listing-and-ab-testing/README.md)
 
 ### 3. Main-image creative — apply requested brand-positioning text
 
@@ -154,7 +154,7 @@ The following items remain recorded as deferred or awaiting reprioritization. Th
 - **Context:** Wesley told Justin the top creative version would proceed as the approved design and asked whether it could be A/B tested against the current Compact A+ content.
 - **Next:** Resume after the temporary 3PL-only focus. Confirm whether the A/B test was approved and eligible, then document the experiment setup and schedule in the existing testing workflow.
 - **Status:** Top design version selected per Wesley's November 12 update; A/B test decision and execution remain unconfirmed. Deferred until the next meeting / reprioritization.
-- **Related:** [A/B Testing & Listing Planning](../ab-test/README.md) · [Listing Change Calendar](https://docs.google.com/spreadsheets/d/1L5jMrKAYBrO1Q6lrg1fdAKKjkiDS3jgxw6F9STgmD7g/edit?gid=101#gid=101)
+- **Related:** [A/B Testing & Listing Planning](../archive/2026-role-transition/listing-and-ab-testing/README.md) · [Listing Change Calendar](https://docs.google.com/spreadsheets/d/1L5jMrKAYBrO1Q6lrg1fdAKKjkiDS3jgxw6F9STgmD7g/edit?gid=101#gid=101)
 
 ---
 
@@ -193,7 +193,7 @@ The following items remain recorded as deferred or awaiting reprioritization. Th
 - **DIR-003 (2026-12-04):** Retain AWD. Current management direction is that AWD's auto-fulfillment into FBA avoids the manual shipment workflow associated with 3PL/Flexport and is competitively priced enough that no wholesale AWD change is needed.
 - Do not blindly default to AGL for international freight. Benchmark AGL against DDP quotes from Rivera, Tactical, Leopard, and NTMK (providers identified by Maria). Compare service scope, destination, duties/tariffs, exclusions, and validity on a like-for-like basis.
 - DDP is a comparison route, not a selected provider or approved shipment reroute. Maintain a reusable shortlisted forwarder system for future needs.
-- This Dec 4 direction supersedes older R6 language proposing direct-to-FBA / 3PL execution as the immediate target. See [R6 project record](../projects/R6-logistics-optimization/R6-logistics-optimization.md).
+- This Dec 4 direction supersedes older R6 language proposing direct-to-FBA / 3PL execution as the immediate target. See [R6 project record](../archive/2026-role-transition/R6-logistics-optimization/R6-logistics-optimization.md).
 
 ### Inventory Plan — Actuals tab
 - **DIR-004 (2026-12-04):** Update the Actuals tab three days after the first of each month across all marketplaces using actual 30-day unit sales net of deductions plus B2B sales, not order sales.
