@@ -4,6 +4,20 @@ The primary daily update and activity record for Hungry Artisan operations. Add 
 
 ---
 
+## 2026-12-12 — Compact Food Mill MCD destination-correction escalation
+
+- **Estes reconsignment remains unresolved:** Documented the 96-unit Compact Food Mill MCD shipment created under Amazon shipment ID `repl-ship-7ff6dcfa-573e-4f50-a944-256432b2ebe0`, TikTok inbound order `IBR5770126130998710790`, Amazon tracking ID `AMC0017060`, Estes PRO `2972794257`, and BOL `60107301206013046`. The intended destination is TikTok FBT XD01_ONT1, 4560 Hamner Ave, Eastvale, CA 91752; the MCD order currently carries the incorrect Walmart WFS destination in McCordsville, IN.
+- **Pre-pickup notice:** Wesley reports that Estes was contacted on Dec 1 about the incorrect ship-to address, before the Dec 7 pickup. Preserve the original Dec 1 email thread as evidence of advance notice; do not imply that Estes accepted or completed a reroute at that time.
+- **Amazon AWD response:** On Dec 1, Amazon AWD (Case 23757823191) stated that an MCD ship-to address cannot be changed after order creation and advised coordination with the LTL carrier. Amazon supplied tracking ID `AMC0017060`. This is carrier-coordination guidance, not explicit authorization for Estes to amend the BOL or reconsign the freight.
+- **Carrier escalation:** On Dec 11, Wesley requested that Estes redirect the shipment to TikTok FBT Eastvale. Estes personnel escalated the request internally; on Dec 12, OS&D asked for Amazon authorization because Amazon is the paying party, noted Wesley was not listed on the BOL, and requested confirmation that Hungry Artisan is part of Enriched Products, potentially supported by company letterhead.
+- **Evidence supplied Dec 12:** Wesley replied with the Amazon AWD email and a screenshot showing the TikTok shipping label and inbound details. Wesley reports that the supplied TikTok label matches the label associated with the shipment. This supports the intended destination but does not itself establish authority to amend the BOL.
+- **Current status:** **Reroute requested — not confirmed.** Estes has not yet confirmed that the shipment has been reconsigned or that delivery details have been changed. Authorization from Amazon and/or proof of the Hungry Artisan–Enriched Products relationship may still be required. Do not mark the shipment redirected or delivered to TikTok until Estes confirms the revised destination and final delivery evidence is available.
+- **Next action:** Await Estes' response to the Dec 12 evidence. If authorization remains the blocker, request Amazon AWD to contact Estes directly and authorize the change; provide official Enriched Products letterhead confirming the Hungry Artisan relationship if requested. Confirm any reconsignment fee and obtain approval before accepting additional charges.
+- **Source records:** Amazon AWD Case `23757823191` and Dec 1 email; Estes email thread for PRO `2972794257` / BOL `60107301206013046` (Dec 1–12), including the Dec 12 OS&D request and Wesley's evidence reply. Email content and attachments were supplied by Wesley; this repository entry is a timeline summary, not a carrier confirmation.
+
+---
+
+
 ## 2026-12-05 — R6 closure and task-status reconciliation
 
 - **R6 logistics optimization closed:** Updated task export records seven providers' rate cards collected, comparison prepared for Justin, and Justin's decision to retain AWD over the evaluated 3PL alternatives. Pending Matrix Fulfillment and PCLA follow-ups are closed; no further R6 3PL outreach or quote collection is required from Wesley. The comparison and rate cards remain archived as reusable references.
